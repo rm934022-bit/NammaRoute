@@ -1,0 +1,898 @@
+{
+  "metadata": {
+    "region": "Sathyamangalam – Gobichettipalayam – Erode – Coimbatore Corridor (Tamil Nadu)",
+    "disclaimer": "DEMO DATA ONLY: Routes, stops, bus numbers, and sample departure windows are illustrative demonstration data for the hackathon. Always confirm live bus platforms and timings with the local TNSTC conductor or bus stand enquiry counter.",
+    "isDemoData": true,
+    "lastUpdated": "2026-11-28"
+  },
+  "places": [
+    {
+      "id": "sathyamangalam",
+      "canonicalName": "Sathyamangalam",
+      "category": "town",
+      "aliases": [
+        "sathy",
+        "sathi",
+        "saty",
+        "sathyamangalam",
+        "sathiyamangalam",
+        "sathy bus stand",
+        "sathyamangalam bus stand",
+        "sathy town"
+      ],
+      "tamilNames": [
+        "சத்தியமங்கலம்",
+        "சத்தி",
+        "சத்தியமங்கலம் பேருந்து நிலையம்"
+      ],
+      "hindiNames": ["सत्यमंगलम", "सथी"],
+      "teluguNames": ["సత్యమంగళం", "సతి"],
+      "nearestBusStop": "Sathyamangalam Central Bus Stand",
+      "coordinates": { "lat": 11.5052, "lng": 77.2375 }
+    },
+    {
+      "id": "bit",
+      "canonicalName": "Bannari Amman Institute of Technology",
+      "category": "college",
+      "aliases": [
+        "bit",
+        "bit sathy",
+        "bannari",
+        "bannari amman",
+        "bannari amman institute",
+        "bannari amman institute of technology",
+        "bannari college",
+        "bit college",
+        "alathukombai"
+      ],
+      "tamilNames": [
+        "பண்ணாரி அம்மன் கல்லூரி",
+        "பண்ணாரி அம்மன் இன்ஸ்டிடியூட்",
+        "பிஐடி",
+        "பி.ஐ.டி",
+        "பண்ணாரி"
+      ],
+      "hindiNames": ["बन्नारी अम्मन कॉलेज", "बीआईटी", "बन्नारी"],
+      "teluguNames": ["బన్నారి అమ్మన్ కాలేజీ", "బిఐటి"],
+      "nearestBusStop": "BIT Gate / Alathukombai Stop",
+      "coordinates": { "lat": 11.497, "lng": 77.2772 }
+    },
+    {
+      "id": "sathy_gh",
+      "canonicalName": "Sathyamangalam Government Hospital",
+      "category": "hospital",
+      "aliases": [
+        "sathy gh",
+        "sathy hospital",
+        "sathy government hospital",
+        "sathyamangalam hospital",
+        "sathyamangalam government hospital",
+        "sathy govt hospital"
+      ],
+      "tamilNames": [
+        "சத்தியமங்கலம் அரசு மருத்துவமனை",
+        "சத்தி மருத்துவமனை",
+        "சத்தி ஆஸ்பத்திரி"
+      ],
+      "hindiNames": ["सत्यमंगलम सरकारी अस्पताल"],
+      "teluguNames": ["సత్యమంగళం ప్రభుత్వ ఆసుపత్రి"],
+      "nearestBusStop": "Sathyamangalam GH / Athani Road Stop",
+      "coordinates": { "lat": 11.5089, "lng": 77.2438 }
+    },
+    {
+      "id": "gobichettipalayam",
+      "canonicalName": "Gobichettipalayam",
+      "category": "town",
+      "aliases": [
+        "gobi",
+        "gobichettipalayam",
+        "gobi bus stand",
+        "kopichettipalayam"
+      ],
+      "tamilNames": [
+        "கோபிசெட்டிபாளையம்",
+        "கோபி",
+        "கோபி பேருந்து நிலையம்"
+      ],
+      "hindiNames": ["गोबिचेट्टीपलायम", "गोबी"],
+      "teluguNames": ["గోబిచెట్టిపాళయం", "గోబి"],
+      "nearestBusStop": "Gobichettipalayam Bus Stand",
+      "coordinates": { "lat": 11.4549, "lng": 77.4422 }
+    },
+    {
+      "id": "gobi_college",
+      "canonicalName": "Gobi Arts & Science College",
+      "category": "college",
+      "aliases": [
+        "gobi arts",
+        "gobi college",
+        "gobi arts college",
+        "gobi arts and science college",
+        "karattadipalayam"
+      ],
+      "tamilNames": [
+        "கோபி கலை அறிவியல் கல்லூரி",
+        "கோபி கல்லூரி"
+      ],
+      "hindiNames": ["गोबी आर्ट्स कॉलेज"],
+      "teluguNames": ["గోబి ఆర్ట్స్ కాలేజీ"],
+      "nearestBusStop": "Karattadipalayam / Gobi Arts College Gate",
+      "coordinates": { "lat": 11.4488, "lng": 77.4071 }
+    },
+    {
+      "id": "erode",
+      "canonicalName": "Erode Central Bus Stand",
+      "category": "transit_hub",
+      "aliases": [
+        "erode",
+        "erode bus stand",
+        "erode central",
+        "erode railway station",
+        "erode town"
+      ],
+      "tamilNames": [
+        "ஈரோடு",
+        "ஈரோடு பேருந்து நிலையம்",
+        "ஈரோடு பஸ் ஸ்டாண்ட்"
+      ],
+      "hindiNames": ["इरोड", "इरोड बस स्टैंड"],
+      "teluguNames": ["ఈరోడ్", "ఈరోడ్ బస్ స్టాండ్"],
+      "nearestBusStop": "Erode Central Bus Stand",
+      "coordinates": { "lat": 11.341, "lng": 77.7172 }
+    },
+    {
+      "id": "erode_gh",
+      "canonicalName": "Erode Government Hospital",
+      "category": "hospital",
+      "aliases": [
+        "erode gh",
+        "erode hospital",
+        "erode government hospital",
+        "erode govt hospital",
+        "erode medical college"
+      ],
+      "tamilNames": [
+        "ஈரோடு அரசு மருத்துவமனை",
+        "ஈரோடு மருத்துவமனை",
+        "ஈரோடு ஆஸ்பத்திரி"
+      ],
+      "hindiNames": ["इरोड सरकारी अस्पताल"],
+      "teluguNames": ["ఈరోడ్ ప్రభుత్వ ఆసుపత్రి"],
+      "nearestBusStop": "Erode GH / Panneerselvam Park Stop",
+      "coordinates": { "lat": 11.3446, "lng": 77.7219 }
+    },
+    {
+      "id": "bannari_temple",
+      "canonicalName": "Bannari Amman Temple",
+      "category": "temple",
+      "aliases": [
+        "bannari temple",
+        "bannari amman temple",
+        "bannari kovil",
+        "bannari koil"
+      ],
+      "tamilNames": [
+        "பண்ணாரி அம்மன் கோவில்",
+        "பண்ணாரி கோவில்"
+      ],
+      "hindiNames": ["बन्नारी अम्मन मंदिर"],
+      "teluguNames": ["బన్నారి అమ్మన్ గుడి"],
+      "nearestBusStop": "Bannari Temple Arch Stop",
+      "coordinates": { "lat": 11.5318, "lng": 77.1436 }
+    }
+  ],
+  "routes": [
+    {
+      "id": "sathy-bit-direct-14a",
+      "originId": "sathyamangalam",
+      "destinationId": "bit",
+      "routeTitle": {
+        "ta": "நேரடி நகரப் பேருந்து 14A / 14B (சத்தியமங்கலம் → BIT)",
+        "tanglish": "Direct Town Bus 14A / 14B (Sathy → BIT)",
+        "en": "Direct Town Bus 14A / 14B (Sathyamangalam → BIT)",
+        "hi": "सीधी टाउन बस 14A / 14B (सत्यमंगलम → BIT)",
+        "te": "నేరుగా టౌన్ బస్సు 14A / 14B (సత్యమంగళం → BIT)"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Platform 2 (Athani / Mysore Road Bay)",
+      "alightingStop": "BIT Gate / Alathukombai Bus Stop",
+      "busNumbers": ["14A", "14B", "Sathy–Alathukombai Town"],
+      "serviceType": "TNSTC Town Bus (Direct)",
+      "boardingInstructions": {
+        "ta": "சத்தியமங்கலம் மத்திய பேருந்து நிலையம் பிளாட்பாரம் 2-ல் 14A அல்லது 14B நகரப் பேருந்தில் ஏறுங்கள். நடத்துநரிடம் 'BIT கேட்' என்று சொல்லி டிக்கெட் வாங்குங்கள்.",
+        "tanglish": "Sathy Central Bus Stand Platform 2 la 14A alladhu 14B Town Bus la yerunga. Conductor kitta 'BIT Gate' nu ticket vangunga.",
+        "en": "Go to Platform 2 at Sathyamangalam Central Bus Stand and board Town Bus 14A or 14B heading towards Alathukombai. Ask the conductor for a ticket to 'BIT Gate'.",
+        "hi": "सत्यमंगलम सेंट्रल बस स्टैंड के प्लेटफॉर्म 2 पर जाएं और अलथुकोम्बई की ओर जाने वाली टाउन बस 14A या 14B में चढ़ें। कंडक्टर से 'BIT गेट' का टिकट लें।",
+        "te": "సత్యమంగళం సెంట్రల్ బస్ స్టాండ్ ప్లాట్‌ఫారమ్ 2 వద్దకు వెళ్లి అలత్తుకొంబై వైపు వెళ్లే టౌన్ బస్సు 14A లేదా 14B ఎక్కండి. కండక్టర్‌ను 'BIT గేట్' టికెట్ అడగండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 20, "max": 28 },
+      "demoFrequencyMinutes": "Every 20–30 mins (morning peak)",
+      "demoDepartureWindows": ["07:30 AM", "07:55 AM", "08:15 AM", "08:35 AM", "09:10 AM", "10:00 AM"],
+      "demoFareEstimateInr": "₹10 – ₹15 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "BIT கேட் நிறுத்தத்தில் இறங்கி, கல்லூரி பிரதான நுழைவாயில் வழியாக உள்ளே 300 மீட்டர் (சுமார் 4 நிமிடம்) நடக்கவும்.",
+        "tanglish": "BIT Gate stop la irangi, main gate vazhiya ulla 300 meter (sumaar 4 mins) nadanga.",
+        "en": "Get down at the BIT Gate stop on the highway, cross safely, and walk 300 meters (~4 mins) through the main entrance arch to the campus blocks.",
+        "hi": "हाईवे पर BIT गेट स्टॉप पर उतरें, सावधानी से सड़क पार करें और मुख्य प्रवेश द्वार से परिसर तक 300 मीटर (लगभग 4 मिनट) पैदल चलें।",
+        "te": "హైవేపై BIT గేట్ స్టాప్ వద్ద దిగి, జాగ్రత్తగా రోడ్డు దాటి ప్రధాన ద్వారం గుండా క్యాంపస్ భవనాలకు 300 మీటర్లు (సుమారు 4 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "14A தவறினால், பண்ணாரி / தாளவாடி செல்லும் மஃபுசில் பேருந்தில் ஏறி அலதுக்கொம்பை / BIT கேட் நிறுத்தத்தில் இறங்கலாம் (மாதிரி இடைவெளி: சுமார் 20 நிமிடம்).",
+        "tanglish": "14A miss aana, Bannari / Talavadi pora Mofussil bus la yeri Alathukombai / BIT Gate stop la irangalam (demo frequency: ~20 mins).",
+        "en": "If you miss 14A, you can board any Bannari or Talavadi-bound Mofussil bus from the adjacent highway bay and ask to stop at BIT Gate / Alathukombai (demo gap: ~20–25 mins).",
+        "hi": "यदि 14A छूट जाए, तो बन्नारी या तलवाड़ी जाने वाली किसी भी मफसिल बस में चढ़ें और BIT गेट / अलथुकोम्बई पर उतरने के लिए कहें (डेमो अंतराल: ~20–25 मिनट)।",
+        "te": "14A బస్సు మిస్ అయితే, బన్నారి లేదా తలవాడి వెళ్లే ఏదైనా మొఫుసిల్ బస్సు ఎక్కి BIT గేట్ / అలత్తుకొంబై వద్ద దిగండి (డెమో సమయ అంతరం: ~20–25 నిమిషాలు)."
+      },
+      "safetyNote": {
+        "ta": "மெயின் ரோட்டில் இறங்கியதும் இருபுறமும் பார்த்து சாலையைக் கடக்கவும்.",
+        "tanglish": "Main road la irangunadhum rendu pakkamum paathu road cross pannunga.",
+        "en": "Check traffic on both sides before crossing near BIT Gate.",
+        "hi": "BIT गेट के पास सड़क पार करने से पहले दोनों तरफ यातायात देखें।",
+        "te": "BIT గేట్ వద్ద రోడ్డు దాటే ముందు రెండు వైపులా ట్రాఫిక్ గమనించండి."
+      },
+      "steps": [
+        {
+          "type": "walk",
+          "instruction": {
+            "ta": "சத்தியமங்கலம் மத்திய பேருந்து நிலையம் பிளாட்பாரம் 2-க்கு செல்லுங்கள்.",
+            "tanglish": "Sathy Central Bus Stand Platform 2 ku ponga.",
+            "en": "Reach Platform 2 at Sathyamangalam Central Bus Stand.",
+            "hi": "सत्यमंगलम सेंट्रल बस स्टैंड के प्लेटफॉर्म 2 पर पहुंचें।",
+            "te": "సత్యమంగళం సెంట్రల్ బస్ స్టాండ్ ప్లాట్‌ఫారమ్ 2 కు చేరుకోండి."
+          }
+        },
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "14A அல்லது 14B நகரப் பேருந்தில் ஏறி, 'BIT கேட்' டிக்கெட் வாங்குங்கள்.",
+            "tanglish": "14A alladhu 14B town bus la yeri 'BIT Gate' ticket vangunga.",
+            "en": "Board Town Bus 14A or 14B and buy a ticket to 'BIT Gate'.",
+            "hi": "टाउन बस 14A या 14B में चढ़ें और 'BIT गेट' का टिकट लें।",
+            "te": "టౌన్ బస్సు 14A లేదా 14B ఎక్కి 'BIT గేట్' టికెట్ తీసుకోండి."
+          }
+        },
+        {
+          "type": "ride",
+          "instruction": {
+            "ta": "அத்தானி சாலை வழியாக சுமார் 20 முதல் 25 நிமிடங்கள் பயணம் செய்யுங்கள்.",
+            "tanglish": "Athani road vazhiya 20 to 25 mins travel pannunga.",
+            "en": "Travel along Athani Road for about 20–25 minutes.",
+            "hi": "अथानी रोड से लगभग 20–25 मिनट की यात्रा करें।",
+            "te": "అథాని రోడ్డు గుండా సుమారు 20–25 నిమిషాలు ప్రయాణించండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "BIT கேட் / அலதுக்கொம்பை நிறுத்தத்தில் இறங்கி 300 மீட்டர் உள்ளே நடக்கவும்.",
+            "tanglish": "BIT Gate / Alathukombai stop la irangi 300m ulla nadanga.",
+            "en": "Get down at BIT Gate / Alathukombai stop and walk 300 m into campus.",
+            "hi": "BIT गेट / अलथुकोम्बई स्टॉप पर उतरें और परिसर में 300 मीटर पैदल चलें।",
+            "te": "BIT గేట్ / అలత్తుకొంబై స్టాప్ వద్ద దిగి క్యాంపస్ లోపలికి 300 మీటర్లు నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-bit-mofussil",
+      "originId": "sathyamangalam",
+      "destinationId": "bit",
+      "routeTitle": {
+        "ta": "மஃபுசில் பேருந்து — பண்ணாரி / தாளவாடி மார்க்கம்",
+        "tanglish": "Mofussil Bus — Bannari / Talavadi Route (Alternative)",
+        "en": "Mofussil Express — Bannari / Talavadi Corridor (Alternative)",
+        "hi": "मफसिल बस — बन्नारी / तलवाड़ी मार्ग (विकल्प)",
+        "te": "మొఫుసిల్ బస్సు — బన్నారి / తలవాడి మార్గం (ప్రత్యామ్నాయం)"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Mysore / Athani Outbound Bay",
+      "alightingStop": "BIT Gate (Alathukombai Highway Stop)",
+      "busNumbers": ["Sathy–Bannari", "Erode–Talavadi", "Gobi–Bannari"],
+      "serviceType": "TNSTC Mofussil / Ordinary",
+      "boardingInstructions": {
+        "ta": "மைசூர் / பண்ணாரி செல்லும் பேருந்துகளில் ஏறுவதற்கு முன் 'BIT கேட் நிற்குமா?' என நடத்துநரிடம் கேட்டு ஏறவும்.",
+        "tanglish": "Mysore / Bannari pora bus la yeruradhuku munna 'BIT Gate nikkuma?' nu conductor kitta kettu yerunga.",
+        "en": "Before boarding a Bannari or Talavadi bus, confirm with the conductor that it stops at 'BIT Gate / Alathukombai'.",
+        "hi": "बन्नारी या तलवाड़ी बस में चढ़ने से पहले कंडक्टर से पूछ लें कि क्या वह 'BIT गेट' पर रुकेगी।",
+        "te": "బన్నారి లేదా తలవాడి బస్సు ఎక్కే ముందు 'BIT గేట్' వద్ద ఆగుతుందో లేదో కండక్టర్‌ను అడగండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 18, "max": 25 },
+      "demoFrequencyMinutes": "Every 25–35 mins",
+      "demoDepartureWindows": ["07:45 AM", "08:20 AM", "08:50 AM", "09:30 AM"],
+      "demoFareEstimateInr": "₹12 – ₹20 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "BIT கேட் நிறுத்தத்தில் இறங்கி 4 நிமிடம் உள்ளே நடக்கவும்.",
+        "tanglish": "BIT Gate la irangi 4 mins ulla nadanga.",
+        "en": "Alight at BIT Gate highway stop and walk 300 m (~4 mins) to campus.",
+        "hi": "BIT गेट हाईवे स्टॉप पर उतरें और परिसर तक 300 मीटर (~4 मिनट) चलें।",
+        "te": "BIT గేట్ హైవే స్టాప్ వద్ద దిగి క్యాంపస్ వరకు 300 మీటర్లు (~4 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "அடுத்த 14A நகரப் பேருந்து அல்லது பண்ணாரி பேருந்திற்கு பிளாட்பாரம் 2-ல் காத்திருக்கவும்.",
+        "tanglish": "Next 14A town bus alladhu Bannari bus ku Platform 2 la wait pannunga.",
+        "en": "Wait at Platform 2 for the next 14A Town Bus or Bannari-bound service.",
+        "hi": "अगली 14A टाउन बस या बन्नारी जाने वाली बस के लिए प्लेटफॉर्म 2 पर प्रतीक्षा करें।",
+        "te": "తదుపరి 14A టౌన్ బస్సు లేదా బన్నారి బస్సు కోసం ప్లాట్‌ఫారమ్ 2 వద్ద వేచి ఉండండి."
+      },
+      "safetyNote": {
+        "ta": "எக்ஸ்பிரஸ் பேருந்துகள் சில சமயம் உள்ளூர் நிறுத்தங்களில் நிற்காது; ஏறும் முன் கேட்கவும்.",
+        "tanglish": "Express bus sila samayam stop aagadhu; yerum munna conductor kitta kelunga.",
+        "en": "Point-to-point express buses may skip local stops; always verify before boarding.",
+        "hi": "कुछ एक्सप्रेस बसें स्थानीय स्टॉप पर नहीं रुकतीं; चढ़ने से पहले जरूर पूछ लें।",
+        "te": "కొన్ని ఎక్స్‌ప్రెస్ బస్సులు స్థానిక స్టాప్‌లలో ఆగవు; ఎక్కే ముందు తప్పక అడగండి."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பண்ணாரி / தாளவாடி பேருந்தில் 'BIT கேட்' நிறுத்தம் கேட்டு ஏறவும்.",
+            "tanglish": "Bannari / Talavadi bus la BIT Gate stop kekkittu yerunga.",
+            "en": "Confirm 'BIT Gate' stop and board a Bannari/Talavadi bus.",
+            "hi": "'BIT गेट' स्टॉप की पुष्टि करके बन्नारी/तलवाड़ी बस में चढ़ें।",
+            "te": "'BIT గేట్' స్టాప్ నిర్ధారించుకుని బన్నారి/తలవాడి బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "18–25 நிமிடத்தில் BIT கேட் நிறுத்தத்தில் இறங்கி கல்லூரிக்குள் நடக்கவும்.",
+            "tanglish": "18-25 mins la BIT Gate la irangi campus ulla nadanga.",
+            "en": "Get down at BIT Gate after 18–25 mins and walk inside.",
+            "hi": "18–25 मिनट बाद BIT गेट पर उतरें और अंदर चलें।",
+            "te": "18–25 నిమిషాల తర్వాత BIT గేట్ వద్ద దిగి లోపలికి నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-sathygh-town",
+      "originId": "sathyamangalam",
+      "destinationId": "sathy_gh",
+      "routeTitle": {
+        "ta": "உள்ளூர் நகரப் பேருந்து — சத்தியமங்கலம் அரசு மருத்துவமனை",
+        "tanglish": "Local Town Bus — Sathyamangalam Govt Hospital",
+        "en": "Local Town Bus — Sathyamangalam Government Hospital",
+        "hi": "स्थानीय टाउन बस — सत्यमंगलम सरकारी अस्पताल",
+        "te": "లోకల్ టౌన్ బస్సు — సత్యమంగళం ప్రభుత్వ ఆసుపత్రి"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Local Town Bay (Platform 1)",
+      "alightingStop": "Sathyamangalam GH / Athani Corner Stop",
+      "busNumbers": ["Town 1", "Town 5", "14A (first stop)"],
+      "serviceType": "Local Town Bus / Share Auto",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 1-ல் நிற்கும் டவுன் பஸ் 1, 5 அல்லது 14A-ல் ஏறி 'GH / ஆஸ்பத்திரி' டிக்கெட் வாங்குங்கள்.",
+        "tanglish": "Platform 1 la nikkira Town Bus 1, 5 alladhu 14A la yeri 'GH / Hospital' ticket vangunga.",
+        "en": "Board Town Bus 1, 5, or 14A at Platform 1 and ask for 'GH / Government Hospital'.",
+        "hi": "प्लेटफॉर्म 1 पर टाउन बस 1, 5 या 14A में चढ़ें और 'सरकारी अस्पताल (GH)' का टिकट लें।",
+        "te": "ప్లాట్‌ఫారమ్ 1 వద్ద టౌన్ బస్సు 1, 5 లేదా 14A ఎక్కి 'ప్రభుత్వ ఆసుపత్రి (GH)' టికెట్ తీసుకోండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 8, "max": 12 },
+      "demoFrequencyMinutes": "Every 10–15 mins",
+      "demoDepartureWindows": ["08:00 AM", "08:20 AM", "08:45 AM", "09:10 AM", "09:30 AM", "09:45 AM"],
+      "demoFareEstimateInr": "₹5 – ₹10 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "GH நிறுத்தத்தில் இறங்கியதும் எதிரே உள்ள அரசு மருத்துவமனை வாயிலுக்கு 100 மீட்டர் (2 நிமிடம்) நடக்கவும்.",
+        "tanglish": "GH stop la irangunadhum edhire ulla Govt Hospital gate ku 100 meter (2 mins) nadanga.",
+        "en": "Alight at GH Stop and walk 100 m (~2 mins) directly into the Government Hospital main gate.",
+        "hi": "GH स्टॉप पर उतरें और सरकारी अस्पताल के मुख्य द्वार तक 100 मीटर (~2 मिनट) पैदल चलें।",
+        "te": "GH స్టాప్ వద్ద దిగి ప్రభుత్వ ఆసుపత్రి ప్రధాన ద్వారం వరకు 100 మీటర్లు (~2 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "பேருந்து தாமதமானால் பேருந்து நிலைய வாயிலில் இருந்து ஷேர் ஆட்டோ மூலம் 5 நிமிடத்தில் GH செல்லலாம்.",
+        "tanglish": "Bus late aana bus stand gate la irundhu share auto la 5 mins la GH ku pogalam.",
+        "en": "If the town bus is delayed, shared autos outside the main bus stand gate reach Sathyamangalam GH in ~5 mins.",
+        "hi": "यदि टाउन बस में देरी हो, तो बस स्टैंड गेट के बाहर से शेयर ऑटो से ~5 मिनट में सरकारी अस्पताल पहुंच सकते हैं।",
+        "te": "టౌన్ బస్సు ఆలస్యమైతే బస్ స్టాండ్ గేట్ బయట షేర్ ఆటోలో ~5 నిమిషాల్లో ఆసుపత్రికి చేరుకోవచ్చు."
+      },
+      "safetyNote": {
+        "ta": "வயதான பயணிகள் மருத்துவமனை வாயில் அருகேயே இறங்க நடத்துநரிடம் முன்கூட்டியே தெரிவிக்கவும்.",
+        "tanglish": "Elder passengers hospital gate kitta iranga conductor kitta munnaadiye sollunga.",
+        "en": "Elderly passengers can request the conductor to call out the GH Gate stop clearly.",
+        "hi": "बुजुर्ग यात्री कंडक्टर से अस्पताल गेट स्टॉप पहले ही बता देने का अनुरोध कर सकते हैं।",
+        "te": "వృద్ధ ప్రయాణికులు ఆసుపత్రి గేట్ స్టాప్ రాగానే చెప్పమని కండక్టర్‌ను ముందుగానే కోరవచ్చు."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பிளாட்பாரம் 1-ல் டவுன் பஸ் 1 அல்லது 5-ல் ஏறி GH டிக்கெட் வாங்குங்கள்.",
+            "tanglish": "Platform 1 la Town Bus 1 or 5 la yeri GH ticket vangunga.",
+            "en": "Board Town Bus 1 or 5 at Platform 1 for GH Stop.",
+            "hi": "प्लेटफॉर्म 1 पर टाउन बस 1 या 5 में चढ़कर GH का टिकट लें।",
+            "te": "ప్లాట్‌ఫారమ్ 1 లో టౌన్ బస్సు 1 లేదా 5 ఎక్కి GH టికెట్ తీసుకోండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "10 நிமிடத்தில் GH நிறுத்தத்தில் இறங்கி 100 மீட்டர் நடக்கவும்.",
+            "tanglish": "10 mins la GH stop la irangi 100m nadanga.",
+            "en": "Alight at GH Stop after ~10 mins and walk 100 m to the hospital entrance.",
+            "hi": "~10 मिनट बाद GH स्टॉप पर उतरें और अस्पताल के द्वार तक 100 मीटर चलें।",
+            "te": "~10 నిమిషాల తర్వాత GH స్టాప్ వద్ద దిగి ఆసుపత్రి ద్వారం వరకు 100 మీటర్లు నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-gobi-direct",
+      "originId": "sathyamangalam",
+      "destinationId": "gobichettipalayam",
+      "routeTitle": {
+        "ta": "சத்தியமங்கலம் → கோபிசெட்டிபாளையம் நேரடிப் பேருந்து",
+        "tanglish": "Sathy → Gobichettipalayam Direct Bus",
+        "en": "Sathyamangalam → Gobichettipalayam Direct Bus",
+        "hi": "सत्यमंगलम → गोबिचेट्टीपलायम सीधी बस",
+        "te": "సత్యమంగళం → గోబిచెట్టిపాళయం నేరుగా బస్సు"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Erode / Gobi Bay (Platform 4)",
+      "alightingStop": "Gobichettipalayam Central Bus Stand",
+      "busNumbers": ["Sathy–Erode", "Sathy–Gobi", "Coimbatore–Erode"],
+      "serviceType": "TNSTC Mofussil / Point-to-Point",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 4-ல் 'கோபி / ஈரோடு' பலகை உள்ள பேருந்தில் ஏறுங்கள்.",
+        "tanglish": "Platform 4 la 'Gobi / Erode' board potta bus la yerunga.",
+        "en": "Board any 'Gobi / Erode' bus from Platform 4 at Sathyamangalam Central Bus Stand.",
+        "hi": "सत्यमंगलम सेंट्रल बस स्टैंड के प्लेटफॉर्म 4 से 'गोबी / इरोड' बोर्ड वाली बस में चढ़ें।",
+        "te": "సత్యమంగళం సెంట్రల్ బస్ స్టాండ్ ప్లాట్‌ఫారమ్ 4 నుండి 'గోబి / ఈరోడ్' బోర్డు ఉన్న బస్సు ఎక్కండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 35, "max": 45 },
+      "demoFrequencyMinutes": "Every 15 mins",
+      "demoDepartureWindows": ["07:30 AM", "08:00 AM", "08:30 AM", "09:00 AM", "09:30 AM"],
+      "demoFareEstimateInr": "₹20 – ₹30 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "பேருந்து நேரடியாக கோபிசெட்டிபாளையம் பேருந்து நிலையத்திற்குள் செல்லும்.",
+        "tanglish": "Bus neradiya Gobichettipalayam bus stand ulla pogum.",
+        "en": "The bus pulls directly into Gobichettipalayam Bus Stand; no highway walk needed.",
+        "hi": "बस सीधे गोबिचेट्टीपलायम बस स्टैंड के अंदर जाती है; हाईवे पर चलने की आवश्यकता नहीं है।",
+        "te": "బస్సు నేరుగా గోబిచెట్టిపాళయం బస్ స్టాండ్ లోపలికి వెళ్తుంది; హైవేపై నడవాల్సిన అవసరం లేదు."
+      },
+      "missedBusFallback": {
+        "ta": "ஈரோடு மற்றும் சேலம் வழிப் பேருந்துகள் அனைத்தும் கோபி வழியாகவே செல்லும் (மாதிரி இடைவெளி: 15 நிமிடம்).",
+        "tanglish": "Erode / Salem pora ellam bus um Gobi vazhiya dhaan pogum (demo gap: ~15 mins).",
+        "en": "All Erode and Salem-bound buses from Platform 4 pass through Gobichettipalayam every ~15 mins (demo).",
+        "hi": "प्लेटफॉर्म 4 से इरोड और सलेम जाने वाली सभी बसें हर ~15 मिनट में गोबिचेट्टीपलायम से गुजरती हैं (डेमो)।",
+        "te": "ప్లాట్‌ఫారమ్ 4 నుండి ఈరోడ్ మరియు సేలం వెళ్లే అన్ని బస్సులు ప్రతి ~15 నిమిషాలకు గోబిచెట్టిపాళయం మీదుగా వెళ్తాయి (డెమో)."
+      },
+      "safetyNote": {
+        "ta": "மழைக்காலத்தில் இருக்கைக்காக முன்கூட்டியே பிளாட்பாரம் 4-ல் வரிசையில் நிற்கவும்.",
+        "tanglish": "Morning rush time la seat kidaikka Platform 4 la 10 mins munnaadi nillunga.",
+        "en": "During morning college/office peak hours, arrive 10 mins early at Platform 4 for seating.",
+        "hi": "सुबह की भीड़ के समय सीट के लिए प्लेटफॉर्म 4 पर 10 मिनट पहले पहुंचें।",
+        "te": "ఉదయం రద్దీ సమయంలో సీటు కోసం ప్లాట్‌ఫారమ్ 4 వద్ద 10 నిమిషాలు ముందుగా చేరుకోండి."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பிளாட்பாரம் 4-ல் கோபி / ஈரோடு பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Platform 4 la Gobi / Erode bus la yerunga.",
+            "en": "Board a Gobi / Erode bus at Platform 4.",
+            "hi": "प्लेटफॉर्म 4 पर गोबी / इरोड बस में चढ़ें।",
+            "te": "ప్లాట్‌ఫారమ్ 4 వద్ద గోబి / ఈరోడ్ బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "35–45 நிமிடத்தில் கோபி பேருந்து நிலையத்தில் இறங்குங்கள்.",
+            "tanglish": "35-45 mins la Gobi bus stand la irangunga.",
+            "en": "Alight inside Gobichettipalayam Bus Stand after 35–45 mins.",
+            "hi": "35–45 मिनट बाद गोबिचेट्टीपलायम बस स्टैंड पर उतरें।",
+            "te": "35–45 నిమిషాల తర్వాత గోబిచెట్టిపాళయం బస్ స్టాండ్ లోపల దిగండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-gobi-college-transfer",
+      "originId": "sathyamangalam",
+      "destinationId": "gobi_college",
+      "routeTitle": {
+        "ta": "சத்தியமங்கலம் → கரட்டடிபாளையம் (கோபி கலைக் கல்லூரி)",
+        "tanglish": "Sathy → Karattadipalayam (Gobi Arts College)",
+        "en": "Sathyamangalam → Gobi Arts & Science College (Direct Stop on Route)",
+        "hi": "सत्यमंगलम → गोबी आर्ट्स एंड साइंस कॉलेज",
+        "te": "సత్యమంగళం → గోబి ఆర్ట్స్ అండ్ సైన్స్ కాలేజీ"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Platform 4 (Gobi / Erode Bay)",
+      "alightingStop": "Karattadipalayam / Gobi Arts College Gate",
+      "busNumbers": ["Sathy–Gobi Ordinary", "Sathy–Erode Local"],
+      "serviceType": "TNSTC Ordinary (Stops at College Gate)",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 4-ல் கோபி / ஈரோடு சாதாரணப் பேருந்தில் ஏறி 'கரட்டடிபாளையம் / கோபி காலேஜ்' என்று டிக்கெட் கேளுங்கள்.",
+        "tanglish": "Platform 4 la Gobi ordinary bus la yeri 'Karattadipalayam / Gobi Arts College' ticket vangunga.",
+        "en": "Board a Gobi/Erode Ordinary bus at Platform 4 (avoid non-stop LSS express) and ask for 'Karattadipalayam / Gobi Arts College'.",
+        "hi": "प्लेटफॉर्म 4 पर गोबी/इरोड ऑर्डिनरी बस में चढ़ें (नॉन-स्टॉप एक्सप्रेस से बचें) और 'करट्टाडिपलायम / गोबी आर्ट्स कॉलेज' का टिकट लें।",
+        "te": "ప్లాట్‌ఫారమ్ 4 వద్ద గోబి/ఈరోడ్ ఆర్డినరీ బస్సు ఎక్కి 'కరట్టాడిపాళయం / గోబి ఆర్ట్స్ కాలేజీ' టికెట్ అడగండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 28, "max": 35 },
+      "demoFrequencyMinutes": "Every 20 mins",
+      "demoDepartureWindows": ["07:40 AM", "08:05 AM", "08:30 AM", "09:00 AM"],
+      "demoFareEstimateInr": "₹15 – ₹22 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "கல்லூரி கேட் நிறுத்தத்தில் இறங்கி 150 மீட்டர் உள்ளே நடக்கவும்.",
+        "tanglish": "College gate stop la irangi 150m ulla nadanga.",
+        "en": "Alight at Gobi Arts College Gate and walk 150 m (~2 mins) into campus.",
+        "hi": "गोबी आर्ट्स कॉलेज गेट पर उतरें और परिसर में 150 मीटर (~2 मिनट) चलें।",
+        "te": "గోబి ఆర్ట్స్ కాలేజీ గేట్ వద్ద దిగి క్యాంపస్ లోపలికి 150 మీటర్లు (~2 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "எக்ஸ்பிரஸ் பேருந்தில் கோபி பேருந்து நிலையம் சென்று அங்கிருந்து 10 நிமிட உள்ளூர் பேருந்தில் வரலாம்.",
+        "tanglish": "Ordinary miss aana express la Gobi bus stand poittu angirundhu local town bus pidikalam.",
+        "en": "If you take a non-stop express to Gobi Bus Stand, take a short local bus back 3 km to Karattadipalayam.",
+        "hi": "यदि आप नॉन-स्टॉप एक्सप्रेस से गोबी बस स्टैंड जाते हैं, तो वहां से 3 किमी दूर करट्टाडिपलायम के लिए लोकल बस लें।",
+        "te": "మీరు నాన్-స్టాప్ ఎక్స్‌ప్రెస్‌లో గోబి బస్ స్టాండ్‌కు వెళితే, అక్కడి నుండి 3 కి.మీ దూరంలోని కరట్టాడిపాళయానికి లోకల్ బస్సు ఎక్కండి."
+      },
+      "safetyNote": {
+        "ta": "நான்-ஸ்டாப் பேருந்தில் ஏறும் முன் கல்லூரி நிறுத்தத்தில் நிற்குமா எனக் கேட்கவும்.",
+        "tanglish": "Non-stop bus la college stop nikkuma nu kettu yerunga.",
+        "en": "Verify with the conductor that the bus halts at Karattadipalayam before boarding.",
+        "hi": "चढ़ने से पहले कंडक्टर से सुनिश्चित करें कि बस करट्टाडिपलायम पर रुकती है।",
+        "te": "ఎక్కే ముందు బస్సు కరట్టాడిపాళయం వద్ద ఆగుతుందో లేదో కండక్టర్‌ను అడగండి."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பிளாட்பாரம் 4-ல் கோபி சாதாரணப் பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Platform 4 la Gobi ordinary bus la yerunga.",
+            "en": "Board a Gobi/Erode Ordinary bus at Platform 4.",
+            "hi": "प्लेटफॉर्म 4 पर गोबी/इरोड ऑर्डिनरी बस में चढ़ें।",
+            "te": "ప్లాట్‌ఫారమ్ 4 వద్ద గోబి/ఈరోడ్ ఆర్డినరీ బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "30 நிமிடத்தில் கரட்டடிபாளையம் கல்லூரி கேட் நிறுத்தத்தில் இறங்கவும்.",
+            "tanglish": "30 mins la Karattadipalayam college gate la irangunga.",
+            "en": "Alight at Karattadipalayam College Gate after ~30 mins.",
+            "hi": "~30 मिनट बाद करट्टाडिपलायम कॉलेज गेट पर उतरें।",
+            "te": "~30 నిమిషాల తర్వాత కరట్టాడిపాళయం కాలేజీ గేట్ వద్ద దిగండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-erode-gh",
+      "originId": "sathyamangalam",
+      "destinationId": "erode_gh",
+      "routeTitle": {
+        "ta": "சத்தியமங்கலம் → ஈரோடு அரசு மருத்துவமனை (ஈரோடு பேருந்து நிலையம் வழி)",
+        "tanglish": "Sathy → Erode Govt Hospital (via Erode Bus Stand)",
+        "en": "Sathyamangalam → Erode Government Hospital (1 Transfer)",
+        "hi": "सत्यमंगलम → इरोड सरकारी अस्पताल (1 ट्रांसफर)",
+        "te": "సత్యమంగళం → ఈరోడ్ ప్రభుత్వ ఆసుపత్రి (1 బస్సు మార్పు)"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Platform 4 (Erode Bay)",
+      "alightingStop": "Erode GH / Panneerselvam Park Stop",
+      "busNumbers": ["Sathy–Erode Express", "Town Bus 2 / 7 (from Erode BS)"],
+      "serviceType": "Mofussil + Town Bus Transfer",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 4-ல் ஈரோடு பேருந்தில் ஏறி ஈரோடு மத்திய பேருந்து நிலையத்தில் இறங்குங்கள். அங்கிருந்து GH செல்லும் டவுன் பஸ் 2 அல்லது 7-ல் ஏறவும்.",
+        "tanglish": "Platform 4 la Erode bus la yeri Erode Bus Stand la irangunga. Anga irundhu GH pora Town Bus 2 or 7 pidinga.",
+        "en": "Board an Erode Express bus at Platform 4 to Erode Central Bus Stand. Transfer there to Town Bus 2 or 7 towards Panneerselvam Park / GH.",
+        "hi": "प्लेटफॉर्म 4 से इरोड एक्सप्रेस बस में चढ़ें और इरोड सेंट्रल बस स्टैंड पर उतरें। वहां से पन्नीरसेल्वम पार्क / GH के लिए टाउन बस 2 या 7 लें।",
+        "te": "ప్లాట్‌ఫారమ్ 4 నుండి ఈరోడ్ ఎక్స్‌ప్రెస్ బస్సు ఎక్కి ఈరోడ్ సెంట్రల్ బస్ స్టాండ్‌లో దిగండి. అక్కడి నుండి పన్నీర్‌సెల్వం పార్క్ / GH వైపు వెళ్లే టౌన్ బస్సు 2 లేదా 7 ఎక్కండి."
+      },
+      "transferPoints": [
+        {
+          "stopName": "Erode Central Bus Stand (Town Bus Bay)",
+          "waitEstimateMinutes": "5–10 mins",
+          "instruction": {
+            "ta": "ஈரோடு பேருந்து நிலையத்தில் இறங்கி, டவுன் பஸ் பே பகுதியில் GH / பன்னீர்செல்வம் பார்க் பேருந்தில் மாறவும்.",
+            "tanglish": "Erode Bus Stand la irangi, Town Bus bay la GH / Panneerselvam Park bus maarunga.",
+            "en": "Alight at Erode Central Bus Stand and walk to the local Town Bus bay for Bus 2 or 7 to Erode GH.",
+            "hi": "इरोड सेंट्रल बस स्टैंड पर उतरें और इरोड GH के लिए बस 2 या 7 लेने हेतु लोकल टाउन बस बे पर जाएं।",
+            "te": "ఈరోడ్ సెంట్రల్ బస్ స్టాండ్‌లో దిగి, ఈరోడ్ GH కోసం బస్సు 2 లేదా 7 ఎక్కడానికి లోకల్ టౌన్ బస్ బే వద్దకు వెళ్లండి."
+          }
+        }
+      ],
+      "durationMinutes": { "min": 80, "max": 100 },
+      "demoFrequencyMinutes": "Every 15–20 mins",
+      "demoDepartureWindows": ["07:30 AM", "08:00 AM", "08:25 AM", "09:00 AM"],
+      "demoFareEstimateInr": "₹45 – ₹60 total (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "ஈரோடு GH நிறுத்தத்தில் இறங்கி 120 மீட்டர் மருத்துவமனை நுழைவாயிலுக்கு நடக்கவும்.",
+        "tanglish": "Erode GH stop la irangi 120m hospital gate ku nadanga.",
+        "en": "Alight at Erode GH Stop and walk 120 m (~2 mins) to the hospital entrance.",
+        "hi": "इरोड GH स्टॉप पर उतरें और अस्पताल के प्रवेश द्वार तक 120 मीटर (~2 मिनट) चलें।",
+        "te": "ఈరోడ్ GH స్టాప్ వద్ద దిగి ఆసుపత్రి ద్వారం వరకు 120 మీటర్లు (~2 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "ஈரோடு பேருந்து நிலையத்திலிருந்து GH வெறும் 1.5 கி.மீ; டவுன் பஸ் தாமதமானால் ஆட்டோவில் செல்லலாம்.",
+        "tanglish": "Erode Bus Stand la irundhu GH 1.5 km dhaan; town bus late aana auto la 5 mins la pogalam.",
+        "en": "Erode GH is 1.5 km from Erode Central Bus Stand; if town buses are delayed, auto-rickshaws take ~5 mins.",
+        "hi": "इरोड GH, इरोड बस स्टैंड से केवल 1.5 किमी दूर है; टाउन बस में देरी होने पर ऑटो ~5 मिनट में पहुंचा देता है।",
+        "te": "ఈరోడ్ బస్ స్టాండ్ నుండి ఈరోడ్ GH కేవలం 1.5 కి.మీ దూరంలో ఉంది; టౌన్ బస్సు ఆలస్యమైతే ఆటోలో ~5 నిమిషాల్లో వెళ్లవచ్చు."
+      },
+      "safetyNote": {
+        "ta": "ஈரோடு பேருந்து நிலையத்தில் மாறும்போது உடமைகளைப் பத்திரமாக வைத்துக் கொள்ளுங்கள்.",
+        "tanglish": "Erode bus stand la bus maarum bodhu bags pathirama vechikonga.",
+        "en": "Keep medical files and belongings secure while transferring at Erode Bus Stand.",
+        "hi": "इरोड बस स्टैंड पर बस बदलते समय अपने दस्तावेज़ और सामान सुरक्षित रखें।",
+        "te": "ఈరోడ్ బస్ స్టాండ్‌లో బస్సు మారేటప్పుడు మీ బ్యాగులు మరియు పత్రాలను జాగ్రత్తగా ఉంచుకోండి."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "சத்தியமங்கலம் பிளாட்பாரம் 4-ல் ஈரோடு பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Sathy Platform 4 la Erode bus la yerunga.",
+            "en": "Board an Erode bus from Platform 4 at Sathyamangalam.",
+            "hi": "सत्यमंगलम में प्लेटफॉर्म 4 से इरोड बस में चढ़ें।",
+            "te": "సత్యమంగళం ప్లాట్‌ఫారమ్ 4 నుండి ఈరోడ్ బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "transfer",
+          "instruction": {
+            "ta": "ஈரோடு பேருந்து நிலையத்தில் இறங்கி GH செல்லும் டவுன் பஸ் 2 / 7-ல் மாறுங்கள்.",
+            "tanglish": "Erode Bus Stand la irangi GH pora Town Bus 2 / 7 la maarunga.",
+            "en": "Transfer at Erode Central Bus Stand to Town Bus 2 or 7 towards GH.",
+            "hi": "इरोड सेंट्रल बस स्टैंड पर उतरकर GH के लिए टाउन बस 2 या 7 लें।",
+            "te": "ఈరోడ్ సెంట్రల్ బస్ స్టాండ్‌లో దిగి GH వైపు వెళ్లే టౌన్ బస్సు 2 లేదా 7 ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "ஈரோடு GH நிறுத்தத்தில் இறங்கி 120 மீட்டர் நடக்கவும்.",
+            "tanglish": "Erode GH stop la irangi 120m nadanga.",
+            "en": "Alight at Erode GH Stop and walk 120 m to the hospital gate.",
+            "hi": "इरोड GH स्टॉप पर उतरें और अस्पताल गेट तक 120 मीटर चलें।",
+            "te": "ఈరోడ్ GH స్టాప్ వద్ద దిగి ఆసుపత్రి గేట్ వరకు 120 మీటర్లు నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "gobi-bit-transfer",
+      "originId": "gobichettipalayam",
+      "destinationId": "bit",
+      "routeTitle": {
+        "ta": "கோபி → BIT (சத்தியமங்கலம் வழியாக 1 மாற்றம்)",
+        "tanglish": "Gobi → BIT (1 Transfer at Sathyamangalam)",
+        "en": "Gobichettipalayam → BIT (via Sathyamangalam Transfer)",
+        "hi": "गोबिचेट्टीपलायम → BIT (सत्यमंगलम में 1 ट्रांसफर)",
+        "te": "గోబిచెట్టిపాళయం → BIT (సత్యమంగళంలో 1 బస్సు మార్పు)"
+      },
+      "startingBusStop": "Gobichettipalayam Central Bus Stand — Sathy / Mysore Bay",
+      "alightingStop": "BIT Gate / Alathukombai Stop",
+      "busNumbers": ["Gobi–Sathy", "14A / 14B (from Sathy)"],
+      "serviceType": "TNSTC Mofussil + Town Bus Transfer",
+      "boardingInstructions": {
+        "ta": "கோபி பேருந்து நிலையத்தில் சத்தியமங்கலம் பேருந்தில் ஏறி, சத்தியில் 14A பேருந்திற்கு மாறவும்.",
+        "tanglish": "Gobi Bus Stand la Sathy bus la yeri, Sathy la 14A bus ku maarunga.",
+        "en": "Board a Sathyamangalam-bound bus at Gobi Bus Stand. Transfer at Sathyamangalam Platform 2 to Town Bus 14A/14B to BIT Gate.",
+        "hi": "गोबी बस स्टैंड से सत्यमंगलम जाने वाली बस लें। सत्यमंगलम प्लेटफॉर्म 2 पर BIT गेट के लिए टाउन बस 14A/14B में बदलें।",
+        "te": "గోబి బస్ స్టాండ్ నుండి సత్యమంగళం బస్సు ఎక్కండి. సత్యమంగళం ప్లాట్‌ఫారమ్ 2 వద్ద BIT గేట్ కోసం టౌన్ బస్సు 14A/14B మారండి."
+      },
+      "transferPoints": [
+        {
+          "stopName": "Sathyamangalam Central Bus Stand (Platform 2)",
+          "waitEstimateMinutes": "10–15 mins",
+          "instruction": {
+            "ta": "சத்தியமங்கலம் பேருந்து நிலையம் பிளாட்பாரம் 2-ல் 14A / 14B பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Sathy Bus Stand Platform 2 la 14A / 14B bus la yerunga.",
+            "en": "Transfer at Sathyamangalam Central Bus Stand Platform 2 to Town Bus 14A or 14B.",
+            "hi": "सत्यमंगलम बस स्टैंड प्लेटफॉर्म 2 पर टाउन बस 14A या 14B में बदलें।",
+            "te": "సత్యమంగళం బస్ స్టాండ్ ప్లాట్‌ఫారమ్ 2 వద్ద టౌన్ బస్సు 14A లేదా 14B కి మారండి."
+          }
+        }
+      ],
+      "durationMinutes": { "min": 65, "max": 85 },
+      "demoFrequencyMinutes": "Every 15–20 mins",
+      "demoDepartureWindows": ["07:15 AM", "07:45 AM", "08:10 AM", "08:40 AM"],
+      "demoFareEstimateInr": "₹30 – ₹45 total (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "BIT கேட் நிறுத்தத்தில் இறங்கி 300 மீட்டர் உள்ளே நடக்கவும்.",
+        "tanglish": "BIT Gate stop la irangi 300m ulla nadanga.",
+        "en": "Alight at BIT Gate stop and walk 300 m (~4 mins) inside campus.",
+        "hi": "BIT गेट स्टॉप पर उतरें और परिसर में 300 मीटर (~4 मिनट) चलें।",
+        "te": "BIT గేట్ స్టాప్ వద్ద దిగి క్యాంపస్ లోపలికి 300 మీటర్లు (~4 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "கோபியில் நேரடி பண்ணாரி பேருந்து கிடைத்தால் சத்தியில் மாறாமல் நேரடியாக BIT கேட் செல்லலாம்.",
+        "tanglish": "Gobi la direct Bannari bus kidaicha Sathy la maarama neradiya BIT Gate pogalam.",
+        "en": "Look out for occasional direct Gobi–Bannari buses at Gobi Bus Stand, which skip the Sathyamangalam transfer.",
+        "hi": "गोबी बस स्टैंड पर कभी-कभी सीधी गोबी-बन्नारी बसें भी मिलती हैं जिनसे बदलाव की जरूरत नहीं होती।",
+        "te": "గోబి బస్ స్టాండ్‌లో అప్పుడప్పుడు నేరుగా గోబి–బన్నారి బస్సులు ఉంటాయి, అవి ఎక్కితే సత్యమంగళంలో మారాల్సిన అవసరం ఉండదు."
+      },
+      "safetyNote": {
+        "ta": "காலை 9 மணிக்குள் சேர கோபியிலிருந்து 7:45-க்குள் புறப்படுவது நல்லது.",
+        "tanglish": "9 AM kulla reach aaga Gobi la irundhu 7:45 AM kulla kilamburadhu nalladhu.",
+        "en": "To reach BIT before 9:00 AM from Gobi, aim for a ~7:45 AM departure.",
+        "hi": "गोबी से सुबह 9:00 बजे से पहले BIT पहुंचने के लिए ~7:45 AM तक निकलना बेहतर है।",
+        "te": "గోబి నుండి ఉదయం 9:00 లోపు BIT చేరుకోవడానికి ~7:45 AM లోపు బయలుదేరడం మంచిది."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "கோபி பேருந்து நிலையத்தில் சத்தியமங்கலம் பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Gobi Bus Stand la Sathy bus la yerunga.",
+            "en": "Board a Sathyamangalam bus at Gobichettipalayam Bus Stand.",
+            "hi": "गोबी बस स्टैंड से सत्यमंगलम बस में चढ़ें।",
+            "te": "గోబి బస్ స్టాండ్ నుండి సత్యమంగళం బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "transfer",
+          "instruction": {
+            "ta": "சத்தியமங்கலம் பிளாட்பாரம் 2-ல் 14A / 14B பேருந்திற்கு மாறுங்கள்.",
+            "tanglish": "Sathy Platform 2 la 14A / 14B bus ku maarunga.",
+            "en": "Transfer at Sathyamangalam Platform 2 to Town Bus 14A/14B.",
+            "hi": "सत्यमंगलम प्लेटफॉर्म 2 पर टाउन बस 14A/14B में बदलें।",
+            "te": "సత్యమంగళం ప్లాట్‌ఫారమ్ 2 వద్ద టౌన్ బస్సు 14A/14B కి మారండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "BIT கேட் நிறுத்தத்தில் இறங்கி 300 மீட்டர் உள்ளே நடக்கவும்.",
+            "tanglish": "BIT Gate stop la irangi 300m ulla nadanga.",
+            "en": "Alight at BIT Gate stop and walk 300 m into campus.",
+            "hi": "BIT गेट स्टॉप पर उतरें और परिसर में 300 मीटर पैदल चलें।",
+            "te": "BIT గేట్ స్టాప్ వద్ద దిగి క్యాంపస్ లోపలికి 300 మీటర్లు నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-erode-direct",
+      "originId": "sathyamangalam",
+      "destinationId": "erode",
+      "routeTitle": {
+        "ta": "சத்தியமங்கலம் → ஈரோடு மத்திய பேருந்து நிலையம்",
+        "tanglish": "Sathy → Erode Central Bus Stand (Direct Express)",
+        "en": "Sathyamangalam → Erode Central Bus Stand (Direct Express)",
+        "hi": "सत्यमंगलम → इरोड सेंट्रल बस स्टैंड (सीधी एक्सप्रेस)",
+        "te": "సత్యమంగళం → ఈరోడ్ సెంట్రల్ బస్ స్టాండ్ (నేరుగా ఎక్స్‌ప్రెస్)"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Platform 4",
+      "alightingStop": "Erode Central Bus Stand",
+      "busNumbers": ["Sathy–Erode LSS", "Sathy–Erode Ordinary"],
+      "serviceType": "TNSTC Mofussil / LSS Express",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 4-ல் 'ஈரோடு' பலகை உள்ள பேருந்தில் ஏறுங்கள்.",
+        "tanglish": "Platform 4 la 'Erode' board potta bus la yerunga.",
+        "en": "Board an 'Erode' LSS or Ordinary bus at Platform 4.",
+        "hi": "प्लेटफॉर्म 4 से 'इरोड' बोर्ड वाली LSS या साधारण बस में चढ़ें।",
+        "te": "ప్లాట్‌ఫారమ్ 4 నుండి 'ఈరోడ్' బోర్డు ఉన్న LSS లేదా సాధారణ బస్సు ఎక్కండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 65, "max": 80 },
+      "demoFrequencyMinutes": "Every 15 mins",
+      "demoDepartureWindows": ["07:15 AM", "07:45 AM", "08:15 AM", "08:45 AM", "09:15 AM"],
+      "demoFareEstimateInr": "₹35 – ₹45 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "பேருந்து ஈரோடு மத்திய பேருந்து நிலையத்தின் உள்ளேயே நிறுத்தப்படும்.",
+        "tanglish": "Bus Erode Central Bus Stand ullaye nikkum.",
+        "en": "The bus terminates inside Erode Central Bus Stand.",
+        "hi": "बस इरोड सेंट्रल बस स्टैंड के अंदर समाप्त होती है।",
+        "te": "బస్సు ఈరోడ్ సెంట్రల్ బస్ స్టాండ్ లోపలే ఆగుతుంది."
+      },
+      "missedBusFallback": {
+        "ta": "நேரடி ஈரோடு பேருந்து இல்லாவிட்டால் கோபி சென்று அங்கிருந்து 10 நிமிடத்திற்கு ஒருமுறை ஈரோடு பேருந்து பிடிக்கலாம்.",
+        "tanglish": "Direct Erode bus illana Gobi poittu angirundhu frequent Erode bus pidikalam.",
+        "en": "If a direct Erode bus isn't ready, take any Gobi bus and change at Gobi Bus Stand where Erode buses leave every 10 mins.",
+        "hi": "यदि सीधी इरोड बस तैयार न हो, तो गोबी की बस लें और गोबी बस स्टैंड से हर 10 मिनट में मिलने वाली इरोड बस पकड़ें।",
+        "te": "నేరుగా ఈరోడ్ బస్సు లేకపోతే గోబి బస్సు ఎక్కి, గోబి బస్ స్టాండ్ నుండి ప్రతి 10 నిమిషాలకు ఉండే ఈరోడ్ బస్సు మారవచ్చు."
+      },
+      "safetyNote": {
+        "ta": "LSS எக்ஸ்பிரஸ் பேருந்து சாதாரணப் பேருந்தை விட 15 நிமிடம் வேகமாகச் செல்லும்.",
+        "tanglish": "LSS Express bus ordinary vida 15 mins fast ah pogum.",
+        "en": "LSS Express buses have fewer halts and save ~15 minutes over ordinary services.",
+        "hi": "LSS एक्सप्रेस बसें कम स्टॉप पर रुकती हैं और साधारण बस से ~15 मिनट तेज पहुंचती हैं।",
+        "te": "LSS ఎక్స్‌ప్రెస్ బస్సులు తక్కువ స్టాప్‌లలో ఆగుతాయి మరియు సాధారణ బస్సు కంటే ~15 నిమిషాలు వేగంగా చేరుస్తాయి."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பிளாட்பாரம் 4-ல் ஈரோடு LSS பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Platform 4 la Erode LSS bus la yerunga.",
+            "en": "Board an Erode LSS bus at Platform 4.",
+            "hi": "प्लेटफॉर्म 4 पर इरोड LSS बस में चढ़ें।",
+            "te": "ప్లాట్‌ఫారమ్ 4 వద్ద ఈరోడ్ LSS బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "சுமார் 65–80 நிமிடத்தில் ஈரோடு பேருந்து நிலையத்தில் இறங்குங்கள்.",
+            "tanglish": "65-80 mins la Erode Bus Stand la irangunga.",
+            "en": "Alight inside Erode Central Bus Stand after 65–80 mins.",
+            "hi": "65–80 मिनट बाद इरोड सेंट्रल बस स्टैंड पर उतरें।",
+            "te": "65–80 నిమిషాల తర్వాత ఈరోడ్ సెంట్రల్ బస్ స్టాండ్‌లో దిగండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    },
+    {
+      "id": "sathy-bannari-temple",
+      "originId": "sathyamangalam",
+      "destinationId": "bannari_temple",
+      "routeTitle": {
+        "ta": "சத்தியமங்கலம் → பண்ணாரி அம்மன் கோவில்",
+        "tanglish": "Sathy → Bannari Amman Temple",
+        "en": "Sathyamangalam → Bannari Amman Temple",
+        "hi": "सत्यमंगलम → बन्नारी अम्मन मंदिर",
+        "te": "సత్యమంగళం → బన్నారి అమ్మన్ ఆలయం"
+      },
+      "startingBusStop": "Sathyamangalam Central Bus Stand — Platform 2 (Mysore Road)",
+      "alightingStop": "Bannari Temple Arch Stop",
+      "busNumbers": ["Sathy–Bannari", "Erode–Mysore", "14C Temple Special"],
+      "serviceType": "TNSTC Mofussil / Temple Special",
+      "boardingInstructions": {
+        "ta": "பிளாட்பாரம் 2-ல் பண்ணாரி / தாளவாடி / மைசூர் பேருந்தில் ஏறி 'பண்ணாரி கோவில்' டிக்கெட் வாங்குங்கள்.",
+        "tanglish": "Platform 2 la Bannari / Talavadi bus la yeri 'Bannari Kovil' ticket vangunga.",
+        "en": "Board any Bannari, Talavadi, or Mysore bus at Platform 2 and ask for 'Bannari Temple'.",
+        "hi": "प्लेटफॉर्म 2 पर बन्नारी, तलवाड़ी या मैसूर बस में चढ़ें और 'बन्नारी मंदिर' का टिकट लें।",
+        "te": "ప్లాట్‌ఫారమ్ 2 వద్ద బన్నారి, తలవాడి లేదా మైసూర్ బస్సు ఎక్కి 'బన్నారి ఆలయం' టికెట్ తీసుకోండి."
+      },
+      "transferPoints": [],
+      "durationMinutes": { "min": 25, "max": 32 },
+      "demoFrequencyMinutes": "Every 20–30 mins",
+      "demoDepartureWindows": ["07:00 AM", "07:45 AM", "08:30 AM", "09:15 AM", "10:00 AM"],
+      "demoFareEstimateInr": "₹15 – ₹22 (Demo estimate)",
+      "walkingInstructions": {
+        "ta": "பண்ணாரி கோவில் வளைவில் இறங்கி 200 மீட்டர் கோவில் பிரகாரத்திற்கு நடக்கவும்.",
+        "tanglish": "Bannari Kovil arch la irangi 200m temple ku nadanga.",
+        "en": "Alight at Bannari Temple Arch Stop and walk 200 m (~3 mins) to the temple entrance.",
+        "hi": "बन्नारी मंदिर आर्च स्टॉप पर उतरें और मंदिर द्वार तक 200 मीटर (~3 मिनट) चलें।",
+        "te": "బన్నారి ఆలయ ఆర్చ్ స్టాప్ వద్ద దిగి ఆలయ ద్వారం వరకు 200 మీటర్లు (~3 నిమిషాలు) నడవండి."
+      },
+      "missedBusFallback": {
+        "ta": "மைசூர் மற்றும் சாம்ராஜ்நகர் செல்லும் அனைத்து பேருந்துகளும் பண்ணாரி வழியாகச் செல்லும்.",
+        "tanglish": "Mysore / Chamarajanagar pora ellam bus um Bannari vazhiya pogum.",
+        "en": "All Mysore and Chamarajanagar-bound buses stop at Bannari Temple.",
+        "hi": "मैसूर और चामराजनगर जाने वाली सभी बसें बन्नारी मंदिर पर रुकती हैं।",
+        "te": "మైసూర్ మరియు చామరాజనగర్ వెళ్లే అన్ని బస్సులు బన్నారి ఆలయం వద్ద ఆగుతాయి."
+      },
+      "safetyNote": {
+        "ta": "கோவில் திருவிழா நாட்களில் கூட்டம் அதிகமாக இருக்கும்; முன்கூட்டியே கிளம்பவும்.",
+        "tanglish": "Festival days la crowd adhigama irukum; seekirama kilambunga.",
+        "en": "Expect heavier crowds on Tuesdays, Fridays, and festival days.",
+        "hi": "मंगलवार, शुक्रवार और त्योहार के दिनों में अधिक भीड़ की उम्मीद करें।",
+        "te": "మంగళవారం, శుక్రవారం మరియు పండుగ రోజులలో రద్దీ ఎక్కువగా ఉంటుంది."
+      },
+      "steps": [
+        {
+          "type": "board",
+          "instruction": {
+            "ta": "பிளாட்பாரம் 2-ல் பண்ணாரி பேருந்தில் ஏறுங்கள்.",
+            "tanglish": "Platform 2 la Bannari bus la yerunga.",
+            "en": "Board a Bannari/Mysore bus at Platform 2.",
+            "hi": "प्लेटफॉर्म 2 पर बन्नारी/मैसूर बस में चढ़ें।",
+            "te": "ప్లాట్‌ఫారమ్ 2 వద్ద బన్నారి/మైసూర్ బస్సు ఎక్కండి."
+          }
+        },
+        {
+          "type": "alight",
+          "instruction": {
+            "ta": "பண்ணாரி கோவில் வளைவில் இறங்கி 200 மீட்டர் நடக்கவும்.",
+            "tanglish": "Bannari Kovil arch la irangi 200m nadanga.",
+            "en": "Alight at Bannari Temple Arch and walk 200 m to the entrance.",
+            "hi": "बन्नारी मंदिर आर्च पर उतरें और द्वार तक 200 मीटर चलें।",
+            "te": "బన్నారి ఆలయ ఆర్చ్ వద్ద దిగి ద్వారం వరకు 200 మీటర్లు నడవండి."
+          }
+        }
+      ],
+      "isDemoData": true
+    }
+  ]
+}
