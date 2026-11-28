@@ -1,4 +1,4 @@
-import { Communicate } from 'edge-tts-universal';
+import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
 import type { LanguageCode } from './types.js';
 
 const VOICE_MAP: Record<LanguageCode, { voice: string; rate: string }> = {
@@ -38,29 +38,43 @@ export async function synthesizeNeuralSpeech(
   }
 
   const { voice, rate } = VOICE_MAP[language] ?? VOICE_MAP.en;
-  const communicate = new Communicate(cleanText, {
-    voice,
-    rate,
-    connectionTimeout: 5000,
+  const tts = new MsEdgeTTS();
+  let timer: ReturnType<typeof setTimeout> | undefined;
+
+  const synthesisPromise = (async () => {
+    await tts.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
+    const { audioStream } = tts.toStream(cleanText, { rate });
+    const chunks: Buffer[] = [];
+    for await (const chunk of audioStream) {
+      chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
+    }
+    return Buffer.concat(chunks);
+  })();
+
+  const timeoutPromise = new Promise<never>((_resolve, reject) => {
+    timer = setTimeout(() => {
+      reject(new Error('Neural TTS timeout'));
+    }, 5500);
   });
 
-  const chunks: Buffer[] = [];
-  for await (const chunk of communicate.stream()) {
-    if (chunk.type === 'audio' && chunk.data) {
-      chunks.push(chunk.data);
+  try {
+    const audioBuffer = await Promise.race([synthesisPromise, timeoutPromise]);
+    if (audioBuffer.length === 0) {
+      throw new Error('Neural TTS returned empty audio');
+    }
+
+    if (audioCache.size >= MAX_CACHE_ENTRIES) {
+      const oldestKey = audioCache.keys().next().value;
+      if (oldestKey) audioCache.delete(oldestKey);
+    }
+    audioCache.set(cacheKey, audioBuffer);
+    return audioBuffer;
+  } finally {
+    if (timer) clearTimeout(timer);
+    try {
+      tts.close();
+    } catch {
+      // Ignore WebSocket close errors
     }
   }
-
-  const audioBuffer = Buffer.concat(chunks);
-  if (audioBuffer.length === 0) {
-    throw new Error('Neural TTS returned empty audio');
-  }
-
-  if (audioCache.size >= MAX_CACHE_ENTRIES) {
-    const oldestKey = audioCache.keys().next().value;
-    if (oldestKey) audioCache.delete(oldestKey);
-  }
-  audioCache.set(cacheKey, audioBuffer);
-
-  return audioBuffer;
 }

@@ -10,7 +10,7 @@ RUN npm --prefix frontend run build
 
 # Build backend
 COPY backend/package*.json ./backend/
-RUN npm --prefix backend install
+RUN npm --prefix backend install --ignore-scripts
 COPY backend/ ./backend/
 RUN npm --prefix backend run build
 
@@ -21,7 +21,7 @@ ENV NODE_ENV=production
 ENV PORT=3000
 
 COPY --from=builder /app/backend/package*.json ./backend/
-RUN npm --prefix backend install --omit=dev
+RUN npm --prefix backend install --omit=dev --ignore-scripts
 
 COPY --from=builder /app/backend/dist ./backend/dist
 COPY --from=builder /app/backend/data ./backend/data
