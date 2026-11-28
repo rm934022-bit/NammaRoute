@@ -1,0 +1,1107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NammaRoute — Hackathon Pitch Deck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #0f2942;
+        --navy-70: #334e68;
+        --green: #15803d;
+        --green-bg: #eefbf3;
+        --green-line: #bbf7d0;
+        --bg: #ffffff;
+        --tint: #f6f8fb;
+        --ink: #0f172a;
+        --muted: #475569;
+        --subtle: #64748b;
+        --rule: #e2e8f0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      @page {
+        size: 13.333in 7.5in;
+        margin: 0;
+      }
+
+      body {
+        font-family: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+        background: #cbd5e1;
+        color: var(--ink);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .slide {
+        width: 1280px;
+        height: 720px;
+        background: var(--bg);
+        position: relative;
+        overflow: hidden;
+        padding: 40px 58px 34px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        page-break-after: always;
+        break-after: page;
+        margin: 0 auto 24px;
+      }
+
+      @media print {
+        body {
+          background: none;
+        }
+        .slide {
+          margin: 0;
+        }
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .kicker {
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--green);
+      }
+
+      .topbar-right {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--subtle);
+      }
+
+      .h1 {
+        font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+        font-size: 33px;
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: -0.028em;
+        color: var(--navy);
+      }
+
+      .lead {
+        margin-top: 6px;
+        font-size: 15px;
+        line-height: 1.45;
+        color: var(--muted);
+        max-width: 900px;
+      }
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-top: 1px solid var(--rule);
+        font-size: 11px;
+        color: var(--subtle);
+      }
+
+      .device {
+        background: #0f2942;
+        border-radius: 26px;
+        padding: 9px;
+        box-shadow: 0 20px 38px -16px rgba(15, 41, 66, 0.3);
+      }
+
+      .device img {
+        display: block;
+        border-radius: 18px;
+        background: #fff;
+      }
+
+      /* ===== SLIDE 1 ===== */
+      .s1-bg-map {
+        position: absolute;
+        right: 0;
+        top: 65px;
+        width: 530px;
+        height: 590px;
+        pointer-events: none;
+        opacity: 0.55;
+      }
+
+      .s1-main {
+        display: grid;
+        grid-template-columns: 1.18fr 0.82fr;
+        gap: 48px;
+        align-items: center;
+        flex: 1;
+        position: relative;
+        z-index: 2;
+      }
+
+      .s1-brand-lockup {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+
+      .s1-mark {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        background: var(--navy);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .s1-name {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        letter-spacing: -0.035em;
+        color: var(--navy);
+      }
+
+      .s1-tag {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: var(--green);
+        letter-spacing: -0.015em;
+        margin-bottom: 14px;
+      }
+
+      .s1-copy {
+        font-size: 17px;
+        line-height: 1.58;
+        color: var(--muted);
+        max-width: 575px;
+      }
+
+      .s1-sample {
+        margin-top: 26px;
+        padding: 14px 18px;
+        background: var(--tint);
+        border-left: 4px solid var(--green);
+        border-radius: 0 12px 12px 0;
+        max-width: 550px;
+      }
+
+      .s1-sample small {
+        display: block;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 4px;
+      }
+
+      .s1-sample strong {
+        font-size: 16.5px;
+        color: var(--navy);
+      }
+
+      .s1-meta {
+        margin-top: 24px;
+        display: flex;
+        gap: 28px;
+        font-size: 12.5px;
+        color: var(--navy-70);
+        font-weight: 600;
+      }
+
+      .s1-meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+
+      .dot-green {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: var(--green);
+      }
+
+      /* ===== SLIDE 2 ===== */
+      .s2-body {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 44px;
+        flex: 1;
+        align-items: center;
+      }
+
+      .editorial-list {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .ed-row {
+        display: grid;
+        grid-template-columns: 32px 1fr;
+        gap: 14px;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--rule);
+        align-items: start;
+      }
+
+      .ed-row:last-child {
+        border-bottom: none;
+      }
+
+      .ed-num {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--green);
+        padding-top: 1px;
+      }
+
+      .ed-row h4 {
+        font-size: 14.5px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .ed-row p {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.42;
+        margin-top: 2px;
+      }
+
+      .s2-right {
+        background: var(--tint);
+        border: 1px solid var(--rule);
+        border-radius: 20px;
+        padding: 22px 24px;
+        display: grid;
+        grid-template-columns: 1fr 196px;
+        gap: 20px;
+        align-items: center;
+      }
+
+      .compare-block {
+        margin-top: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .before-box {
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: #fff;
+        border: 1px solid #fecaca;
+      }
+
+      .after-box {
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: var(--green-bg);
+        border: 1px solid var(--green-line);
+      }
+
+      /* ===== SLIDE 3 ===== */
+      .s3-body {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 40px;
+        flex: 1;
+        align-items: center;
+      }
+
+      .persona-table {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .p-row {
+        display: grid;
+        grid-template-columns: 195px 1fr;
+        gap: 16px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--rule);
+        align-items: baseline;
+      }
+
+      .p-row:last-child {
+        border-bottom: none;
+      }
+
+      .p-role {
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .p-need {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.4;
+      }
+
+      .targets-panel {
+        background: var(--navy);
+        color: #fff;
+        border-radius: 20px;
+        padding: 24px 26px;
+      }
+
+      .kpi-2x2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px 22px;
+        margin: 18px 0;
+        padding: 16px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .kpi-num {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 34px;
+        font-weight: 800;
+        color: #4ade80;
+        letter-spacing: -0.02em;
+        line-height: 1;
+      }
+
+      .kpi-text {
+        font-size: 12px;
+        color: #e2e8f0;
+        margin-top: 6px;
+        line-height: 1.35;
+      }
+
+      /* ===== SLIDE 4 ===== */
+      .route-line-wrap {
+        position: relative;
+        margin-top: 14px;
+        padding: 8px 0 4px;
+      }
+
+      .route-track {
+        position: absolute;
+        top: 21px;
+        left: 36px;
+        right: 36px;
+        height: 2px;
+        background: #cbd5e1;
+        z-index: 1;
+      }
+
+      .route-nodes {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 10px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .r-node {
+        text-align: center;
+      }
+
+      .r-dot {
+        width: 26px;
+        height: 26px;
+        margin: 0 auto 8px;
+        border-radius: 999px;
+        background: var(--navy);
+        color: #fff;
+        font-size: 11.5px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 3px solid #fff;
+        box-shadow: 0 0 0 1px #cbd5e1;
+      }
+
+      .r-node h5 {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .r-node p {
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 3px;
+        line-height: 1.32;
+      }
+
+      .s4-bottom {
+        display: grid;
+        grid-template-columns: 1.18fr 0.82fr;
+        gap: 32px;
+        align-items: center;
+        flex: 1;
+      }
+
+      .arch-diagram {
+        background: var(--tint);
+        border: 1px solid var(--rule);
+        border-radius: 16px;
+        padding: 18px 20px;
+      }
+
+      .arch-tier {
+        display: grid;
+        grid-template-columns: 155px 1fr;
+        gap: 14px;
+        align-items: center;
+        padding: 10px 14px;
+        background: #fff;
+        border: 1px solid var(--rule);
+        border-radius: 10px;
+      }
+
+      .arch-arrow {
+        text-align: center;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--subtle);
+        padding: 2px 0;
+      }
+
+      /* ===== SLIDE 5 ===== */
+      .s5-cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 28px;
+        flex: 1;
+        align-items: start;
+        margin-top: 14px;
+      }
+
+      .col-block {
+        border-top: 3px solid var(--navy);
+        padding-top: 14px;
+      }
+
+      .col-block.green {
+        border-top-color: var(--green);
+      }
+
+      .col-block h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 12px;
+      }
+
+      .col-item {
+        padding: 9px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .col-item:last-child {
+        border-bottom: none;
+      }
+
+      .col-item strong {
+        display: block;
+        font-size: 13px;
+        color: var(--navy);
+        margin-bottom: 2px;
+      }
+
+      .col-item span {
+        font-size: 12.3px;
+        line-height: 1.42;
+        color: var(--muted);
+      }
+
+      .s5-strip {
+        background: var(--green-bg);
+        border: 1px solid var(--green-line);
+        border-radius: 12px;
+        padding: 12px 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        font-size: 12.8px;
+        color: #14532d;
+      }
+
+      /* ===== SLIDE 6 ===== */
+      .s6-roadmap {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+        margin-top: 10px;
+      }
+
+      .phase-col {
+        border-left: 3px solid var(--green);
+        padding-left: 20px;
+      }
+
+      .phase-col.future {
+        border-left-color: var(--navy);
+      }
+
+      .phase-label {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--green);
+      }
+
+      .phase-col.future .phase-label {
+        color: var(--navy-70);
+      }
+
+      .phase-col h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 19px;
+        font-weight: 800;
+        color: var(--navy);
+        margin: 4px 0 10px;
+      }
+
+      .phase-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+
+      .phase-list li {
+        font-size: 13.5px;
+        line-height: 1.44;
+        color: var(--ink);
+        padding-left: 14px;
+        position: relative;
+      }
+
+      .phase-list li::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 7px;
+        width: 5px;
+        height: 5px;
+        border-radius: 999px;
+        background: var(--green);
+      }
+
+      .phase-col.future .phase-list li::before {
+        background: var(--navy);
+      }
+
+      .closing-quote-band {
+        background: var(--navy);
+        color: #fff;
+        border-radius: 16px;
+        padding: 22px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+      }
+
+      .closing-quote-band p {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 1.38;
+        max-width: 890px;
+      }
+
+      .closing-quote-band span {
+        color: #4ade80;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ==================== SLIDE 1 ==================== -->
+    <section class="slide">
+      <!-- Subtle transit corridor vector motif -->
+      <svg class="s1-bg-map" viewBox="0 0 560 590" fill="none" aria-hidden="true">
+        <path d="M70 540 C150 430, 180 340, 290 280 C390 225, 430 140, 500 50" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="8 8" />
+        <path d="M30 390 C170 360, 260 280, 480 260" stroke="#E2E8F0" stroke-width="2" />
+        <circle cx="170" cy="360" r="7" fill="#BBF7D0" />
+        <circle cx="290" cy="280" r="9" fill="#D9E2EC" />
+        <circle cx="420" cy="145" r="7" fill="#BBF7D0" />
+      </svg>
+
+      <div class="topbar">
+        <span class="kicker">Scaler × Wispr Flow · India Runs on Voice Hackathon</span>
+        <div class="topbar-right">
+          <span>Public Infrastructure &amp; Civic Services</span>
+        </div>
+      </div>
+
+      <div class="s1-main">
+        <div>
+          <div class="s1-brand-lockup">
+            <div class="s1-mark">
+              <svg viewBox="0 0 32 32" width="30" height="30" fill="none" aria-hidden="true">
+                <path d="M7 10C7 7.79 8.79 6 11 6H21C23.21 6 25 7.79 25 10V19C25 21.21 23.21 23 21 23H11C8.79 23 7 21.21 7 19V10Z" stroke="currentColor" stroke-width="2.2" />
+                <path d="M7 15H25" stroke="currentColor" stroke-width="2" />
+                <circle cx="11.5" cy="19" r="1.6" fill="#4ADE80" />
+                <circle cx="20.5" cy="19" r="1.6" fill="#4ADE80" />
+                <path d="M12 26.5C13.8 25.5 18.2 25.5 20 26.5" stroke="#4ADE80" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h1 class="s1-name">NammaRoute</h1>
+          </div>
+
+          <p class="s1-tag">Your Journey. Your Language. Just Speak.</p>
+
+          <p class="s1-copy">
+            A multilingual, voice-first public transport assistant built for rural and semi-urban
+            India—turning natural Tamil, Tanglish, or English speech into clear bus stop and
+            walking directions.
+          </p>
+
+          <div class="s1-sample">
+            <small>Spoken Example Query</small>
+            <strong>“Sathyamangalam la irundhu BIT ku 9 AM kulla poganum.”</strong>
+          </div>
+
+          <div class="s1-meta">
+            <span><i class="dot-green"></i> Tamil · Tanglish · English · Hindi · Telugu</span>
+            <span><i class="dot-green"></i> Zero Mandatory API Keys</span>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+          <div class="device">
+            <img
+              src="/Users/rajamani/.gemini/antigravity/brain/7a975679-534e-42cb-8f44-3c58442ec527/scratch/pitch_deck/screenshots/welcome.png"
+              alt="NammaRoute Welcome Screen"
+              style="width: 248px; height: auto;"
+            />
+          </div>
+          <span style="font-size: 11.5px; font-weight: 600; color: var(--subtle);">
+            Working prototype · Home &amp; Voice Capture
+          </span>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Voice-First Public Transport Assistant</span>
+        <span>01 / 06</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2 ==================== -->
+    <section class="slide">
+      <div class="topbar">
+        <span class="kicker">02 · Problem &amp; Solution</span>
+        <div class="topbar-right"><span>NammaRoute</span></div>
+      </div>
+
+      <div>
+        <h2 class="h1">Maps Assume English &amp; Typing. Everyday Riders Use Voice.</h2>
+        <p class="lead">
+          Rural commuters rarely struggle with the bus itself—they struggle with finding the right route, stop, and transfer.
+        </p>
+      </div>
+
+      <div class="s2-body">
+        <div class="editorial-list">
+          <div class="ed-row">
+            <span class="ed-num">01</span>
+            <div>
+              <h4>Scattered Bus Information</h4>
+              <p>Platform numbers, town bus routes, and stop timings are fragmented across boards and word-of-mouth.</p>
+            </div>
+          </div>
+          <div class="ed-row">
+            <span class="ed-num">02</span>
+            <div>
+              <h4>High Friction in Map Apps</h4>
+              <p>Pin-dropping, zooming, and multi-box forms are hard for commuters with limited digital literacy.</p>
+            </div>
+          </div>
+          <div class="ed-row">
+            <span class="ed-num">03</span>
+            <div>
+              <h4>Language &amp; Code-Switching Barriers</h4>
+              <p>Riders speak Tamil or Tanglish nicknames like “Sathy” or “BIT” rather than formal English names.</p>
+            </div>
+          </div>
+          <div class="ed-row">
+            <span class="ed-num">04</span>
+            <div>
+              <h4>Multi-Bus Transfers &amp; Unfamiliar Stops</h4>
+              <p>Not knowing where to change buses or get down causes stress for elderly and unfamiliar travellers.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="s2-right">
+          <div>
+            <span class="kicker">Our Approach</span>
+            <h3 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 800; color: var(--navy); margin-top: 6px; line-height: 1.25;">
+              Replace forms with one guided voice conversation
+            </h3>
+            <div class="compare-block">
+              <div class="before-box">
+                <strong style="font-size: 11px; color: #991b1b; text-transform: uppercase;">Traditional Apps</strong>
+                <p style="font-size: 12px; color: #7f1d1d; margin-top: 2px;">Type English stops → decode map pins → guess transfer stops silently.</p>
+              </div>
+              <div class="after-box">
+                <strong style="font-size: 11px; color: var(--green); text-transform: uppercase;">NammaRoute</strong>
+                <p style="font-size: 12px; color: #14532d; margin-top: 2px;">Speak naturally → confirm From/To/Time → hear boarding, transfer &amp; walking steps.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+            <div class="device" style="padding: 7px; border-radius: 20px;">
+              <img
+                src="/Users/rajamani/.gemini/antigravity/brain/7a975679-534e-42cb-8f44-3c58442ec527/scratch/pitch_deck/screenshots/confirm.png"
+                alt="NammaRoute Confirmation Card"
+                style="width: 178px; border-radius: 13px;"
+              />
+            </div>
+            <span style="font-size: 10.5px; color: var(--subtle); font-weight: 600;">Confirm before boarding</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Voice replaces typing and map clutter</span>
+        <span>02 / 06</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3 ==================== -->
+    <section class="slide">
+      <div class="topbar">
+        <span class="kicker">03 · Target Users &amp; Potential Impact</span>
+        <div class="topbar-right"><span>NammaRoute</span></div>
+      </div>
+
+      <div>
+        <h2 class="h1">Built for Commuters Underserved by Map-First Tools</h2>
+        <p class="lead">
+          Initial pilot targets <strong>500–1,000 commuters</strong> around Sathyamangalam, with a structured route schema designed to expand across rural and semi-urban India.
+        </p>
+      </div>
+
+      <div class="s3-body">
+        <div class="persona-table">
+          <div class="p-row">
+            <span class="p-role">Rural College Students</span>
+            <span class="p-need">Morning bus connections from villages and taluk towns to campuses before class start times.</span>
+          </div>
+          <div class="p-row">
+            <span class="p-role">Daily-Wage Workers</span>
+            <span class="p-need">Fast, hands-free route and alternate-bus checks without stopping to type.</span>
+          </div>
+          <div class="p-row">
+            <span class="p-role">Elderly Passengers</span>
+            <span class="p-need">Clear spoken directions to government hospitals, exact stops, and short gate walks.</span>
+          </div>
+          <div class="p-row">
+            <span class="p-role">Women Travelling Alone</span>
+            <span class="p-need">Predictable transfer hubs and clear alighting cues when visiting unfamiliar towns.</span>
+          </div>
+          <div class="p-row">
+            <span class="p-role">Limited Digital Literacy</span>
+            <span class="p-need">Zero map reading or English spelling required—just speak and listen in one’s own language.</span>
+          </div>
+        </div>
+
+        <div class="targets-panel">
+          <span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #86efac;">
+            Measurable Pilot Targets · Not Achieved Results
+          </span>
+          <h3 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 19px; font-weight: 800; margin-top: 6px; line-height: 1.28;">
+            Sathyamangalam Pilot Benchmarks<br />(500–1,000 Target Commuters)
+          </h3>
+
+          <div class="kpi-2x2">
+            <div>
+              <div class="kpi-num">80%</div>
+              <div class="kpi-text">Target successful route-planning rate</div>
+            </div>
+            <div>
+              <div class="kpi-num">85%</div>
+              <div class="kpi-text">Target origin &amp; destination accuracy</div>
+            </div>
+            <div>
+              <div class="kpi-num">30%</div>
+              <div class="kpi-text">Target reduction in route-lookup time</div>
+            </div>
+            <div>
+              <div class="kpi-num">80%</div>
+              <div class="kpi-text">Target positive user feedback</div>
+            </div>
+          </div>
+
+          <p style="font-size: 12px; color: #cbd5e1; line-height: 1.45;">
+            These metrics are pre-launch evaluation goals for our upcoming field pilot—no field testing claims are invented.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Sathyamangalam pilot to pan-India rural transit potential</span>
+        <span>03 / 06</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4 ==================== -->
+    <section class="slide">
+      <div class="topbar">
+        <span class="kicker">04 · How NammaRoute Works</span>
+        <div class="topbar-right"><span>NammaRoute</span></div>
+      </div>
+
+      <div>
+        <h2 class="h1">Seven-Step Voice Journey &amp; Lightweight Architecture</h2>
+        <p class="lead">
+          Routes are served from structured local <strong>DEMO DATA</strong>—never invented live bus timings.
+        </p>
+      </div>
+
+      <div class="route-line-wrap">
+        <div class="route-track"></div>
+        <div class="route-nodes">
+          <div class="r-node">
+            <div class="r-dot">1</div>
+            <h5>Speak</h5>
+            <p>Tamil, Tanglish, or English voice query</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">2</div>
+            <h5>Transcribe</h5>
+            <p>Browser STT with editable text</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">3</div>
+            <h5>Understand</h5>
+            <p>Origin, destination &amp; arrival time</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">4</div>
+            <h5>Confirm</h5>
+            <p>Verify trip or clarify ambiguity</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">5</div>
+            <h5>Recommend</h5>
+            <p>Structured demo bus &amp; walk steps</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">6</div>
+            <h5>Speak Back</h5>
+            <p>TTS with Pause, Repeat &amp; Next</p>
+          </div>
+          <div class="r-node">
+            <div class="r-dot">7</div>
+            <h5>Follow-Up</h5>
+            <p>Context-aware Q&amp;A &amp; language switch</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="s4-bottom">
+        <div class="arch-diagram">
+          <div style="font-size: 13px; font-weight: 800; color: var(--navy); margin-bottom: 10px;">
+            Prototype Architecture (Starts With Zero API Keys)
+          </div>
+          <div class="arch-tier">
+            <strong style="font-size: 12.5px; color: var(--navy);">Client &amp; Voice UI</strong>
+            <span style="font-size: 12px; color: var(--muted);">React · TypeScript · Vite · Tailwind CSS · Browser Speech Recognition &amp; TTS</span>
+          </div>
+          <div class="arch-arrow">↓ &nbsp; REST JSON (/api/parse, /api/routes, /api/followup) &nbsp; ↑</div>
+          <div class="arch-tier">
+            <strong style="font-size: 12.5px; color: var(--navy);">Backend Server</strong>
+            <span style="font-size: 12px; color: var(--muted);">Node.js + Express · Code-switched NLU parser, disambiguation &amp; route QA</span>
+          </div>
+          <div class="arch-arrow">↓ &nbsp; Grounded Deterministic Lookup &nbsp; ↑</div>
+          <div class="arch-tier" style="background: var(--green-bg); border-color: var(--green-line);">
+            <strong style="font-size: 12.5px; color: var(--green);">Demo Dataset</strong>
+            <span style="font-size: 12px; color: #14532d; font-weight: 600;">Local JSON (routes.json) — Clearly labeled DEMO DATA, not live buses</span>
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: center; gap: 18px; background: var(--tint); border: 1px solid var(--rule); border-radius: 16px; padding: 14px 18px;">
+          <div class="device" style="padding: 7px; border-radius: 20px;">
+            <img
+              src="/Users/rajamani/.gemini/antigravity/brain/7a975679-534e-42cb-8f44-3c58442ec527/scratch/pitch_deck/screenshots/routes.png"
+              alt="NammaRoute Route Card"
+              style="width: 152px; height: 266px; object-fit: cover; object-position: top; border-radius: 13px;"
+            />
+          </div>
+          <div style="font-size: 12.2px; color: var(--navy); line-height: 1.6;">
+            <strong style="display: block; font-size: 13px; margin-bottom: 4px;">Demo Output Includes</strong>
+            • Starting stop &amp; platform<br />
+            • Boarding bus numbers<br />
+            • Transfer checkpoints<br />
+            • Walking instructions<br />
+            • Spoken playback bar
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Containerized on port 3000 via Docker Compose</span>
+        <span>04 / 06</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5 ==================== -->
+    <section class="slide">
+      <div class="topbar">
+        <span class="kicker">05 · Dependencies, Cost &amp; Reliability</span>
+        <div class="topbar-right"><span>NammaRoute</span></div>
+      </div>
+
+      <div>
+        <h2 class="h1">Zero-Cost Baseline with Clear Fallbacks &amp; Honest Limits</h2>
+        <p class="lead">
+          Designed so microphone denials, browser gaps, or network drops never leave a commuter stranded or misled.
+        </p>
+      </div>
+
+      <div class="s5-cols">
+        <div class="col-block green">
+          <h3>Dependencies &amp; Cost</h3>
+          <div class="col-item">
+            <strong>Browser-Native Speech</strong>
+            <span>Uses Web Speech API (Recognition &amp; Synthesis) where supported at zero per-query cost.</span>
+          </div>
+          <div class="col-item">
+            <strong>No Mandatory Paid Keys</strong>
+            <span>Starts and runs completely without external AI API keys or paid cloud databases.</span>
+          </div>
+          <div class="col-item">
+            <strong>Local Structured Engine</strong>
+            <span>Core routing runs deterministically against local structured JSON data.</span>
+          </div>
+        </div>
+
+        <div class="col-block">
+          <h3>Reliability Fallbacks</h3>
+          <div class="col-item">
+            <strong>Seamless Text Fallback</strong>
+            <span>If mic permission is denied or voice capture fails, users immediately type or tap sample stops.</span>
+          </div>
+          <div class="col-item">
+            <strong>Offline Demo Continuity</strong>
+            <span>Previously loaded demo route data remains accessible if internet connectivity drops.</span>
+          </div>
+          <div class="col-item">
+            <strong>Optional Future AI Hook</strong>
+            <span>Supports optional LLM enhancement via environment variables, falling back cleanly if unavailable.</span>
+          </div>
+        </div>
+
+        <div class="col-block">
+          <h3>Honest Limitations</h3>
+          <div class="col-item">
+            <strong>Variable Browser STT</strong>
+            <span>Indian-language speech recognition support varies across browsers and mobile OS versions.</span>
+          </div>
+          <div class="col-item">
+            <strong>Incomplete Rural Timetables</strong>
+            <span>Rural transport schedules can be incomplete or shift locally without digital notice.</span>
+          </div>
+          <div class="col-item">
+            <strong>No Live Tracking Today</strong>
+            <span>Real-time bus locations require reliable official transit APIs not yet connected.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="s5-strip">
+        <div>
+          <strong>How We Prevent Misinformation:</strong> NammaRoute never invents live bus timings or seat availability. All sample routes carry a <strong>DEMO DATA</strong> label, and ambiguous destinations trigger a clarification prompt instead of guessing.
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Honest architecture over unverified claims</span>
+        <span>05 / 06</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6 ==================== -->
+    <section class="slide">
+      <div class="topbar">
+        <span class="kicker">06 · Launch Strategy, Growth &amp; Closing</span>
+        <div class="topbar-right"><span>NammaRoute</span></div>
+      </div>
+
+      <div>
+        <h2 class="h1">Start Hyperlocal in Sathyamangalam. Scale Corridor by Corridor.</h2>
+        <p class="lead">
+          Validate real-world voice accuracy with daily commuters first, then expand coverage and official data integrations.
+        </p>
+      </div>
+
+      <div class="s6-roadmap">
+        <div class="phase-col">
+          <span class="phase-label">Initial Launch · Local Pilot</span>
+          <h3>Sathyamangalam &amp; Nearby Towns</h3>
+          <ul class="phase-list">
+            <li>Launch a focused pilot around Sathyamangalam and nearby campus/hospital bus routes.</li>
+            <li>Reach college students and regular daily commuters who depend on morning buses.</li>
+            <li>Partner with regional colleges and local community groups to onboard early users.</li>
+            <li>Collect real commuter feedback to expand route coverage and Tanglish/Tamil accuracy.</li>
+          </ul>
+        </div>
+
+        <div class="phase-col future">
+          <span class="phase-label">Future Growth · Post-Prototype</span>
+          <h3>District Expansion &amp; Live Feeds</h3>
+          <ul class="phase-list">
+            <li>Expand the structured stop and corridor dataset to additional towns and districts.</li>
+            <li>Introduce verified community transport updates for local stop landmarks and bay changes.</li>
+            <li>Integrate official state transport schedules where open transit data is available.</li>
+            <li>Explore live bus tracking only when reliable external transport APIs become accessible.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="closing-quote-band">
+        <p>
+          “Nobody should struggle to reach their destination because they cannot read a map or understand an app.
+          <span>Just speak. NammaRoute will guide you.</span>”
+        </p>
+        <div style="text-align: right; flex-shrink: 0;">
+          <div style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 800;">NammaRoute</div>
+          <div style="font-size: 12px; color: #cbd5e1; margin-top: 2px;">Scaler × Wispr Flow Hackathon</div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>NammaRoute · Public Infrastructure &amp; Civic Services</span>
+        <span>06 / 06</span>
+      </div>
+    </section>
+  </body>
+</html>
