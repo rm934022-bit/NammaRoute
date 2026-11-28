@@ -1,4 +1,4 @@
-import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
+import { Communicate } from 'edge-tts-universal';
 import type { LanguageCode } from './types.js';
 
 const VOICE_MAP: Record<LanguageCode, { voice: string; rate: string }> = {
@@ -38,31 +38,20 @@ export async function synthesizeNeuralSpeech(
   }
 
   const { voice, rate } = VOICE_MAP[language] ?? VOICE_MAP.en;
-  const tts = new MsEdgeTTS();
-
-  const synthesisPromise = (async () => {
-    await tts.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
-    const { audioStream } = tts.toStream(cleanText, { rate });
-    const chunks: Buffer[] = [];
-    for await (const chunk of audioStream) {
-      chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
-    }
-    tts.close();
-    return Buffer.concat(chunks);
-  })();
-
-  const timeoutPromise = new Promise<never>((_resolve, reject) => {
-    setTimeout(() => {
-      try {
-        tts.close();
-      } catch {
-        // Ignore close errors on timeout
-      }
-      reject(new Error('Neural TTS timeout'));
-    }, 6000);
+  const communicate = new Communicate(cleanText, {
+    voice,
+    rate,
+    connectionTimeout: 5000,
   });
 
-  const audioBuffer = await Promise.race([synthesisPromise, timeoutPromise]);
+  const chunks: Buffer[] = [];
+  for await (const chunk of communicate.stream()) {
+    if (chunk.type === 'audio' && chunk.data) {
+      chunks.push(chunk.data);
+    }
+  }
+
+  const audioBuffer = Buffer.concat(chunks);
   if (audioBuffer.length === 0) {
     throw new Error('Neural TTS returned empty audio');
   }
