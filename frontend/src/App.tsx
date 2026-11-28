@@ -393,6 +393,7 @@ export function App() {
               isPaused={tts.isPaused}
               activeStepIndex={tts.activeStepIndex}
               voiceWarning={tts.voiceWarning}
+              voiceMode={tts.voiceMode}
               onStartVoiceGuidance={(route) =>
                 tts.startGuidance(
                   route.steps.map((s) => s.instruction[language]),

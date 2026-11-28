@@ -8,6 +8,7 @@ export interface UseSpeechSynthesisResult {
   isPaused: boolean;
   activeStepIndex: number | null;
   voiceWarning: string | null;
+  voiceMode: 'neural' | 'browser' | null;
   speakText: (text: string, language: LanguageCode) => void;
   startGuidance: (steps: string[], language: LanguageCode, startAt?: number) => void;
   repeatCurrent: () => void;
@@ -17,55 +18,111 @@ export interface UseSpeechSynthesisResult {
   stopSpeech: () => void;
 }
 
+const neuralAudioCache = new Map<string, string>();
+
+async function fetchNeuralAudioUrl(text: string, language: LanguageCode): Promise<string> {
+  const key = `${language}:${text}`;
+  const cached = neuralAudioCache.get(key);
+  if (cached) return cached;
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 5500);
+  try {
+    const res = await fetch('/api/tts', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      signal: controller.signal,
+      body: JSON.stringify({ text, language }),
+    });
+    if (!res.ok) {
+      throw new Error(`TTS HTTP ${res.status}`);
+    }
+    const blob = await res.blob();
+    const url = URL.createObjectURL(blob);
+    neuralAudioCache.set(key, url);
+    return url;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 export function useSpeechSynthesis(): UseSpeechSynthesisResult {
-  const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const browserTtsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const audioSupported = typeof window !== 'undefined' && typeof Audio !== 'undefined';
+  const ttsSupported = audioSupported || browserTtsSupported;
 
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
   const [activeStepIndex, setActiveStepIndex] = useState<number | null>(null);
   const [voiceWarning, setVoiceWarning] = useState<string | null>(null);
+  const [voiceMode, setVoiceMode] = useState<'neural' | 'browser' | null>(null);
 
   const stepsRef = useRef<string[]>([]);
   const stepIdxRef = useRef<number>(0);
   const langRef = useRef<LanguageCode>('tanglish');
   const guidanceActiveRef = useRef(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playbackSessionRef = useRef(0);
 
-  const pickVoice = useCallback((language: LanguageCode): { voice: SpeechSynthesisVoice | null; warning: string | null } => {
-    if (!ttsSupported) return { voice: null, warning: null };
-    const voices = window.speechSynthesis.getVoices();
-    if (voices.length === 0) return { voice: null, warning: null };
-
-    const langConfig = LANGUAGE_OPTIONS.find((l) => l.code === language);
-    const targetLocale = langConfig?.ttsLocale ?? 'en-IN';
-    const langPrefix = targetLocale.split('-')[0].toLowerCase();
-
-    const exact = voices.find((v) => v.lang.toLowerCase() === targetLocale.toLowerCase());
-    if (exact) return { voice: exact, warning: null };
-
-    const sameLang = voices.find((v) => v.lang.toLowerCase().startsWith(langPrefix));
-    if (sameLang) return { voice: sameLang, warning: null };
-
-    const indianEnglish = voices.find((v) => v.lang.toLowerCase() === 'en-in');
-    const anyEnglish = voices.find((v) => v.lang.toLowerCase().startsWith('en'));
-
-    if (language === 'ta' || language === 'hi' || language === 'te') {
-      return {
-        voice: indianEnglish ?? anyEnglish ?? voices[0],
-        warning: `No native ${langConfig?.label ?? language} TTS voice is installed on this device; reading with fallback voice while showing full ${langConfig?.nativeLabel} text on screen.`,
-      };
+  const stopActiveAudio = useCallback(() => {
+    playbackSessionRef.current += 1;
+    if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
     }
+    if (browserTtsSupported) {
+      window.speechSynthesis.cancel();
+    }
+  }, [browserTtsSupported]);
 
-    return { voice: indianEnglish ?? anyEnglish ?? voices[0], warning: null };
-  }, [ttsSupported]);
+  const pickBrowserVoice = useCallback(
+    (language: LanguageCode): { voice: SpeechSynthesisVoice | null; warning: string | null } => {
+      if (!browserTtsSupported) return { voice: null, warning: null };
+      const voices = window.speechSynthesis.getVoices();
+      if (voices.length === 0) return { voice: null, warning: null };
 
-  const speakSingleUtterance = useCallback(
+      const langConfig = LANGUAGE_OPTIONS.find((l) => l.code === language);
+      const targetLocale = langConfig?.ttsLocale ?? 'en-IN';
+      const langPrefix = targetLocale.split('-')[0].toLowerCase();
+
+      const exact = voices.find((v) => v.lang.toLowerCase() === targetLocale.toLowerCase());
+      if (exact) return { voice: exact, warning: null };
+
+      const sameLang = voices.find((v) => v.lang.toLowerCase().startsWith(langPrefix));
+      if (sameLang) return { voice: sameLang, warning: null };
+
+      const indianEnglish = voices.find((v) => v.lang.toLowerCase() === 'en-in');
+      const anyEnglish = voices.find((v) => v.lang.toLowerCase().startsWith('en'));
+
+      if (language === 'ta' || language === 'hi' || language === 'te') {
+        return {
+          voice: indianEnglish ?? anyEnglish ?? voices[0],
+          warning: `Neural voice offline and no native ${langConfig?.label ?? language} voice is installed on this device; reading with device fallback voice.`,
+        };
+      }
+
+      return { voice: indianEnglish ?? anyEnglish ?? voices[0], warning: null };
+    },
+    [browserTtsSupported],
+  );
+
+  const speakWithBrowserFallback = useCallback(
     (text: string, language: LanguageCode, onDone?: () => void) => {
-      if (!ttsSupported) return;
+      if (!browserTtsSupported) {
+        setIsSpeaking(false);
+        setIsPaused(false);
+        guidanceActiveRef.current = false;
+        return;
+      }
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       const langConfig = LANGUAGE_OPTIONS.find((l) => l.code === language);
-      const { voice, warning } = pickVoice(language);
+      const { voice, warning } = pickBrowserVoice(language);
       setVoiceWarning(warning);
+      setVoiceMode('browser');
 
       if (voice) {
         utterance.voice = voice;
@@ -95,7 +152,48 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
 
       window.speechSynthesis.speak(utterance);
     },
-    [pickVoice, ttsSupported],
+    [browserTtsSupported, pickBrowserVoice],
+  );
+
+  const speakSingleUtterance = useCallback(
+    async (text: string, language: LanguageCode, onDone?: () => void) => {
+      stopActiveAudio();
+      const sessionId = playbackSessionRef.current;
+      setIsSpeaking(true);
+      setIsPaused(false);
+      setVoiceWarning(null);
+
+      try {
+        const audioUrl = await fetchNeuralAudioUrl(text, language);
+        if (playbackSessionRef.current !== sessionId) return;
+
+        const audio = new Audio(audioUrl);
+        audioRef.current = audio;
+        setVoiceMode('neural');
+
+        audio.onended = () => {
+          if (playbackSessionRef.current !== sessionId) return;
+          audioRef.current = null;
+          if (onDone) {
+            onDone();
+          } else {
+            setIsSpeaking(false);
+            setIsPaused(false);
+          }
+        };
+        audio.onerror = () => {
+          if (playbackSessionRef.current !== sessionId) return;
+          audioRef.current = null;
+          speakWithBrowserFallback(text, language, onDone);
+        };
+
+        await audio.play();
+      } catch {
+        if (playbackSessionRef.current !== sessionId) return;
+        speakWithBrowserFallback(text, language, onDone);
+      }
+    },
+    [speakWithBrowserFallback, stopActiveAudio],
   );
 
   const playStepAt = useCallback(
@@ -112,7 +210,12 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
       stepIdxRef.current = index;
       setActiveStepIndex(index);
 
-      speakSingleUtterance(steps[index], langRef.current, () => {
+      // Prefetch next step audio quietly so step transitions are seamless
+      if (index + 1 < steps.length) {
+        void fetchNeuralAudioUrl(steps[index + 1], langRef.current).catch(() => {});
+      }
+
+      void speakSingleUtterance(steps[index], langRef.current, () => {
         if (guidanceActiveRef.current && stepIdxRef.current + 1 < stepsRef.current.length) {
           playStepAt(stepIdxRef.current + 1);
         } else {
@@ -129,7 +232,7 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
     (text: string, language: LanguageCode) => {
       guidanceActiveRef.current = false;
       setActiveStepIndex(null);
-      speakSingleUtterance(text, language);
+      void speakSingleUtterance(text, language);
     },
     [speakSingleUtterance],
   );
@@ -146,11 +249,9 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
   );
 
   const repeatCurrent = useCallback(() => {
-    if (!ttsSupported) return;
-    if (stepsRef.current.length > 0) {
-      guidanceActiveRef.current = true;
-      playStepAt(stepIdxRef.current);
-    }
+    if (!ttsSupported || stepsRef.current.length === 0) return;
+    guidanceActiveRef.current = true;
+    playStepAt(stepIdxRef.current);
   }, [playStepAt, ttsSupported]);
 
   const nextStep = useCallback(() => {
@@ -161,36 +262,46 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
   }, [playStepAt, ttsSupported]);
 
   const pauseSpeech = useCallback(() => {
-    if (!ttsSupported) return;
-    window.speechSynthesis.pause();
-    setIsPaused(true);
-  }, [ttsSupported]);
+    if (audioRef.current) {
+      audioRef.current.pause();
+      setIsPaused(true);
+      return;
+    }
+    if (browserTtsSupported) {
+      window.speechSynthesis.pause();
+      setIsPaused(true);
+    }
+  }, [browserTtsSupported]);
 
   const resumeSpeech = useCallback(() => {
-    if (!ttsSupported) return;
-    window.speechSynthesis.resume();
-    setIsPaused(false);
-  }, [ttsSupported]);
+    if (audioRef.current) {
+      void audioRef.current.play();
+      setIsPaused(false);
+      return;
+    }
+    if (browserTtsSupported) {
+      window.speechSynthesis.resume();
+      setIsPaused(false);
+    }
+  }, [browserTtsSupported]);
 
   const stopSpeech = useCallback(() => {
     guidanceActiveRef.current = false;
-    if (ttsSupported) {
-      window.speechSynthesis.cancel();
-    }
+    stopActiveAudio();
     setIsSpeaking(false);
     setIsPaused(false);
     setActiveStepIndex(null);
-  }, [ttsSupported]);
+  }, [stopActiveAudio]);
 
   useEffect(() => {
-    if (!ttsSupported) return;
-    // Trigger voice loading in browsers that populate voices asynchronously
-    window.speechSynthesis.getVoices();
+    if (browserTtsSupported) {
+      window.speechSynthesis.getVoices();
+    }
     return () => {
       guidanceActiveRef.current = false;
-      window.speechSynthesis.cancel();
+      stopActiveAudio();
     };
-  }, [ttsSupported]);
+  }, [browserTtsSupported, stopActiveAudio]);
 
   return {
     ttsSupported,
@@ -198,6 +309,7 @@ export function useSpeechSynthesis(): UseSpeechSynthesisResult {
     isPaused,
     activeStepIndex,
     voiceWarning,
+    voiceMode,
     speakText,
     startGuidance,
     repeatCurrent,

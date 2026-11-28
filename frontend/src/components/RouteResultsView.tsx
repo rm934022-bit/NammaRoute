@@ -26,6 +26,7 @@ interface RouteResultsViewProps {
   isPaused: boolean;
   activeStepIndex: number | null;
   voiceWarning: string | null;
+  voiceMode: 'neural' | 'browser' | null;
   onStartVoiceGuidance: (route: RouteRecommendation) => void;
   onRepeat: () => void;
   onNextStep: () => void;
@@ -44,6 +45,7 @@ export function RouteResultsView({
   isPaused,
   activeStepIndex,
   voiceWarning,
+  voiceMode,
   onStartVoiceGuidance,
   onRepeat,
   onNextStep,
@@ -103,6 +105,8 @@ export function RouteResultsView({
                 </p>
                 <p className="text-xs text-slate-500">
                   Selected: {selectedRoute.routeTitle[language]}
+                  {voiceMode === 'neural' && ' · Fluent Neural Voice'}
+                  {voiceMode === 'browser' && ' · Device Fallback Voice'}
                 </p>
               </div>
             </div>

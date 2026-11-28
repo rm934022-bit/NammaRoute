@@ -8,6 +8,7 @@ import { answerFollowUp } from './followup.js';
 import { tryOptionalLlmParse } from './optionalLlm.js';
 import { parseJourneyInput } from './parser.js';
 import { findRoutes } from './routerEngine.js';
+import { synthesizeNeuralSpeech } from './tts.js';
 import type { LanguageCode, RouteRecommendation } from './types.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -134,6 +135,28 @@ app.post('/api/followup', (req, res) => {
   });
 
   res.json(reply);
+});
+
+app.post('/api/tts', async (req, res) => {
+  const text = typeof req.body?.text === 'string' ? req.body.text.trim() : '';
+  const language = (req.body?.language as LanguageCode | undefined) ?? 'tanglish';
+
+  if (!text || text.length > 1000) {
+    res.status(400).json({ error: 'Text must be between 1 and 1000 characters.' });
+    return;
+  }
+
+  try {
+    const audio = await synthesizeNeuralSpeech(text, language);
+    res.setHeader('Content-Type', 'audio/mpeg');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.send(audio);
+  } catch (err) {
+    res.status(503).json({
+      error: err instanceof Error ? err.message : 'Neural TTS unavailable; use browser fallback.',
+      fallbackToBrowserTts: true,
+    });
+  }
 });
 
 // Serve built frontend static assets in local production / Docker (skipped on Vercel CDN)
